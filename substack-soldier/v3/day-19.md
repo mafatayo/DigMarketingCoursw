@@ -4,7 +4,7 @@
 
 **Bottom line:** A rumor of rotation raised our hopes, then died, because the units beside us had taken losses.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -44,13 +44,11 @@ Rest, I decided, is whatever you can steal from the day.
 
 Hope is a loose tooth. The section keeps touching it and then goes back to work.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Hope is a loose tooth. If somebody you love is waiting for something right now, a diagnosis, a call, a rotation, don't tell them it'll be fine. Tell them you'll wait with them. That's the part that holds.
 
 **Pass it on:** "Waiting is work. Do it with someone."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 19 — Notes: No Rotation
@@ -61,4 +59,4 @@ A soldier can be rotated out. A mother in a basement can't. She has no shift cha
 
 I don't say this to make light of ours. I say it because the wrong people always forget that the war has a night shift.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

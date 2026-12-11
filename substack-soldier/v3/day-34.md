@@ -4,7 +4,7 @@
 
 **Bottom line:** Halyna taught us the tourniquet, and I realized she packs her bag like someone leaving on a trip she knows she'll take.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
 
 ## The Reality on the Ground
 
@@ -44,13 +44,11 @@ Later, going out, I saw her kneel by the door with her bag, checking it. The tou
 
 She packs her bag every night as if for a trip she knows she will take.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Halyna packs her bag like she's leaving for a trip she knows she'll take. Learn to stop a bleed. It takes an afternoon. Then teach the next person, because that's how it works here, and it's how it should work everywhere.
 
 **Pass it on:** "You won't use it. I hope you won't. But one day you'll be the only one with two hands."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 34 — Notes: Basement Ward
@@ -61,4 +59,4 @@ The doctors worked a whole night in a ward with no windows and told me about it 
 
 Everyone I know who works in those wards is somebody's brother. I'd like them given medals. I'd like them given sleep.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

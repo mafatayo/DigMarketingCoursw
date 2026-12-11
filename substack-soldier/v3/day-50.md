@@ -4,7 +4,7 @@
 
 **Bottom line:** Vira read Bohdan's notebook aloud so the donors would hear every sorry, and then she cried.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -52,13 +52,11 @@ I went and sat with the Colonel in the corner, and he leaned into me, and I look
 
 A radio operator reads the notebook aloud so the donors hear every sorry.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Vira read the notebook aloud so the donors would hear every sorry. If you give to anyone, ask them to tell you plainly what went wrong, too. The good ones will. The ones who only send good news are worth a second look.
 
 **Pass it on:** "Behind every lost machine is a boy."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 50 — Notes: The Notebook
@@ -69,4 +67,4 @@ Fifty-six machines. I think about how a donor in a faraway country hears that nu
 
 Everything here has a boy behind it.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

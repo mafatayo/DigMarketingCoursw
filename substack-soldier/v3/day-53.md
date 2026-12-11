@@ -4,7 +4,7 @@
 
 **Bottom line:** A false ceasefire rumor made me want to believe it more than anyone, and the shelling got worse that night.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Frequencies, call procedures and signal details are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Frequencies, call procedures and signal details are withheld.
 
 ## The Reality on the Ground
 
@@ -54,13 +54,11 @@ That night, though, the shelling was worse than it had been in a week. As if the
 
 Everyone wants to believe it. A day of hope costs a night of shelling.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I wanted that ceasefire more than anyone, and the shelling got worse. Before you share a hopeful rumor this week, find the source. It matters more than being first. The people living it will thank you.
 
 **Pass it on:** "Wait a day. Most rumors die by lunch."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 53 — Notes: Ending It
@@ -71,4 +69,4 @@ Everyone here wants it to stop. Nobody's allowed to say it first; it sounds like
 
 What we mean is: we want it to end in a way our children don't have to fight again. We want it to end because it's finished, not because someone's tired.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

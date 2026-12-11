@@ -4,7 +4,7 @@
 
 **Bottom line:** I taught Yaroslav to listen, he heard a threat first, and I'm afraid of what that costs him.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -78,13 +78,11 @@ I looked at Motor. Motor looked at me. Neither of us said it. I'd made him bette
 
 A boy hears it first, and his teacher knows what that costs.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I taught a boy to hear what's coming and I'm afraid of what that costs him. If you teach someone anything, ask yourself what it's for. Then tell them honestly.
 
 **Pass it on:** "Listen under the first sound. There's always something under it."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 79 — Notes: Teaching Children to Listen
@@ -95,4 +93,4 @@ Mothers here teach their children to hear the difference between a plane and a d
 
 I taught a nineteen-year-old to do it this month. He's good. I'm not proud.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

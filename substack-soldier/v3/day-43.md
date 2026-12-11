@@ -4,7 +4,7 @@
 
 **Bottom line:** Electricity became currency, and I spent my last charge hearing my wife's voice.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -54,13 +54,11 @@ We charged everything. Every phone, every radio. Zenko charged a tiny mp3 player
 
 The last ten minutes of charge, spent on a kitchen four hundred kilometers away.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 My last ten minutes of charge went on my wife's voice. Charge somebody's phone this week, at the library, at the station, in your home. It's the closest thing I know to giving a person their family.
 
 **Pass it on:** "A power bank is a mother's call to her son."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 43 — Notes: The Phone Is a Lifeline
@@ -71,4 +69,4 @@ Everyone here has a power bank. It isn't for games. It's so that a mother in one
 
 Charge someone's phone this week. It's a small gift. It might be the one that matters.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

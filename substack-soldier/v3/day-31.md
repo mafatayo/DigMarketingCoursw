@@ -4,7 +4,7 @@
 
 **Bottom line:** An enemy drone watched us for eleven minutes; an hour later one hit the next position.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -52,13 +52,11 @@ Later Bohdan flew a patrol of his own. I stood behind him and watched the little
 
 Everyone goes still. The kettle is put on again very softly.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I can't tell you much about what overhead means without saying too much. What I can say is that not everything up there is looking for a soldier. If you've got a minute, read how humanitarian groups warn people about drones near homes, and pass it on to someone who'd never think to look.
 
 **Pass it on:** "The thing to fear isn't the machine. It's the person at the other end."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 31 — Notes: Not Looking for Us
@@ -69,4 +67,4 @@ Some of the machines overhead aren't looking for soldiers at all. I can't say mo
 
 It's why the grandmother in the village now hangs her washing inside.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

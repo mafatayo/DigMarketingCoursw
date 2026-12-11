@@ -4,7 +4,7 @@
 
 **Bottom line:** On Day 90, Yaroslav shaves with Pasha's razor and Motor hums the whole song.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -56,13 +56,11 @@ I just listen.
 
 A boy shaves with a dead man's razor, and a sergeant sings the whole song.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Ninety days, and a sergeant sang the whole song. If this series got to you, here's what I'd ask. Pick one organization you trust, read its accounts, and give if you can. Then pass these posts on, with the word fiction attached, so nobody mistakes what they are. That's all.
 
 **Pass it on:** "End it, so the baker can sleep."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 90 — Notes: End It
@@ -75,4 +73,4 @@ Whoever can end this, end it. End it in a way that doesn't leave a child with a 
 
 Please. We're tired. We've counted enough.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** My first night in the dugout taught me the only rule I needed: outgoing is ours, incoming is theirs, and don't listen too hard.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ There was a chip in the handle. I put my thumb in it.
 
 A chipped mug with a cartoon cat is passed across a crate before anyone says welcome.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Somebody told me to stop listening so hard and sleep. I'd tell you the opposite: listen harder to what's already around you. Take a first-aid course this month, a real one, with a mannequin and an instructor. It's the best thing I've seen anyone learn here.
 
 **Pass it on:** "Ours leave. Theirs arrive. If you hear it arrive, it's already someone else's."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 2 — Notes: Evacuated
@@ -67,4 +65,4 @@ It's the word we use for the wounded, for the children, for whole villages, for 
 
 In one week I've heard it said about four people. I don't yet know what happened to any of them, and neither, I suspect, does the person who said it.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

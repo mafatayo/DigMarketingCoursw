@@ -4,7 +4,7 @@
 
 **Bottom line:** My mother broke her hip running to a basement during an alert, and I couldn't go to her.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -60,13 +60,11 @@ When I came down, the dugout went quiet the way it does. Nobody asked. Halyna lo
 
 He can't go to her. He can say he's eating, and that the dog likes him.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 My mother broke her hip running to a basement. If you know an older person who lives alone, check their stairs and their shoes, then call them on Sunday. It's the cheapest kind of help there is, and it works.
 
 **Pass it on:** "The old people who fall on the stairs don't make the news."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 27 — Notes: The Stairs
@@ -77,4 +75,4 @@ Statistics that don't make the news: how many old people break a hip running to 
 
 Nobody counts the ones who fall.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** Pasha, whose bunk I sleep above, died of wounds, and Motor decided his razor stays on the shelf.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ Motor hummed his four bars until about three, and then stopped, and I heard him 
 
 The razor stays on the shelf at the same angle, a small decision about not being finished yet.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 If you ever have to deliver news like Halyna did, slow down and say the name first. That's the whole lesson. And if you want to support the people who do that work every day, look for the ones with accountable accounts, a hospital, a Red Cross unit, a counseling line.
 
 **Pass it on:** "When you give bad news, say the name first. Then wait."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 14 — Notes: His Sister
@@ -67,4 +65,4 @@ Pasha had a sister. She's twenty-two. She was told on the phone, by a stranger, 
 
 If you ever have to be the one who delivers that kind of news: slow down. Say the name first. Let there be a pause. It's the last thing she'll remember about the call.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

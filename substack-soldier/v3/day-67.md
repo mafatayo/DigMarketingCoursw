@@ -4,7 +4,7 @@
 
 **Bottom line:** A siren at 2:40 a.m. sent us to the corridor, where my wife said my counting frightened her.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -52,13 +52,11 @@ In the morning after the corridor I walked past her door and the light was on an
 
 A wife says the counting frightens her. A baker feeds a stranger six rolls.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 The counting frightened my wife. If somebody you know jumps at loud sounds, don't joke about it. Ask once if they're okay. Then ask again next week. It means more than you'd think.
 
 **Pass it on:** "'Quiet' means nothing landed near. It doesn't mean nothing happened."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 67 — Notes: It Was Quiet
@@ -69,4 +67,4 @@ When you ask a city how the night was, it says "quiet." It means: nothing landed
 
 I'd like the word retired.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

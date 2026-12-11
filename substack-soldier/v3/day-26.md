@@ -4,7 +4,7 @@
 
 **Bottom line:** A fight over an old football goal gave us three hours of peacetime.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -60,13 +60,11 @@ I lay on the bunk later grinning at the ceiling, and thinking: that's the thing.
 
 Three hours of shouting about a disallowed goal, and then the sergeant concedes.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 We argued about a goal for three hours and it was the best night in weeks. Call somebody you disagree with about something unimportant and argue happily. That's all the work I can ask of you today.
 
 **Pass it on:** "Fighting about nothing felt like peacetime."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 26 — Notes: Watching the Match
@@ -77,4 +75,4 @@ There's a basement in a town on this line where forty people gather on match nig
 
 The shell lands, they pause, they go back. It's the most stubborn thing I've seen. It's not about football.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

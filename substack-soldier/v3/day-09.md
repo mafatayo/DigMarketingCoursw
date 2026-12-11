@@ -4,7 +4,7 @@
 
 **Bottom line:** Motor's four hummed bars are a song about a bus and his wife, and four is all he can afford.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -44,13 +44,11 @@ When we got in, Bohdan asked what the song was. "A song about buses," said Motor
 
 Four bars is what a husband far from home can afford out loud.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Motor gets four bars out loud, and then he stops. I think about the people around you who can only say four bars. Ask them the next question. Then stay.
 
 **Pass it on:** "Four bars is what a man can afford out loud."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 9 — Notes: The Buses
@@ -59,4 +57,4 @@ Motor gets four bars out loud, and then he stops. I think about the people aroun
 
 Before the war Motor's depot ran the city routes. In the first weeks it ran them out of the city, packed to the doors, no timetable. He doesn't say how many. He says only that the buses were never meant for that many and none of them broke down. "Not one," he says. He's prouder of that than of anything.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** A veteran asked what we'll do on the Monday after the war, and I wrote my first list.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -44,13 +44,11 @@ I wrote my own list, the first line trembling a little. *Sound. Quiet. A room th
 
 A welder with a prosthetic leg asks what we will do on a Monday.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A man with a prosthetic leg asked what we'll do on a Monday. Ask the people around you the same thing, and write the answers down. Everyone has a Monday they're afraid of.
 
 **Pass it on:** "Write the plan for Monday now."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 81 — Notes: Monday
@@ -61,4 +59,4 @@ When it's over there'll be a Monday. A city to rebuild, a half-generation of chi
 
 I'd like the plan for Monday written now, by people who've been in the basement.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

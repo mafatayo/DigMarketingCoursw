@@ -4,7 +4,7 @@
 
 **Bottom line:** Larks nested near the wire, and I found four eggs in an old helmet.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -40,13 +40,11 @@ I wanted to say something else here, about helmets, about whose it was. I don't 
 
 A nest in a helmet. Someone's, now someone else's home.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A lark nested near the wire and four eggs sat in a helmet. If you can, spend ten minutes this week watching something that doesn't know about us. A bird, a tree. Then tell someone what you saw.
 
 **Pass it on:** "Nature doesn't read the news. That's why it rests us."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 77 — Notes: The Fields With Signs
@@ -57,4 +55,4 @@ There are fields in this country with red signs at the edge. Don't walk here. Ch
 
 A lark nests on the other side of the sign. It doesn't know. I find that I'm grateful for it.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

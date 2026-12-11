@@ -4,7 +4,7 @@
 
 **Bottom line:** A stray dog adopted us and warned us before a shelling, so we made him a colonel.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ I'll try to deserve that.
 
 A stray leans against a watchman's shin. Nobody asked him to be there.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 The dogs at the gates are still waiting. If you can't help here, help where you are: foster an animal for a week, or give to a rescue near you. It's a small act, and it's the same one.
 
 **Pass it on:** "Somebody told the dog it was only for two days."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 13 — Notes: Left Behind
@@ -67,4 +65,4 @@ When a family leaves in a hurry they tell the dog it's for two days. The dogs wa
 
 There are thousands of them. Nobody counts. It's a small thing to put in an article about a war and it's the thing I can't stop thinking about.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** Vira sang a carol on the open net, and one voice I knew was missing.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Frequencies, call procedures and signal details are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Frequencies, call procedures and signal details are withheld.
 
 ## The Reality on the Ground
 
@@ -40,13 +40,11 @@ I don't know what happened to him. I'm just saying he was meant to be in it.
 
 A hundred voices from a dozen dugouts, and one that isn't there.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A hundred voices on the net and one I couldn't hear. If you sing in a choir, a church, a bar, a shower, dedicate one song this week to somebody missing. You don't have to say it. Just know.
 
 **Pass it on:** "Never ask permission to start a song."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 63 — Notes: The Ones We Can't Reach
@@ -57,4 +55,4 @@ For every family singing there's one that can't be reached. A voice goes off the
 
 I'm not sure how to hold that. I think you hold it by singing anyway.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

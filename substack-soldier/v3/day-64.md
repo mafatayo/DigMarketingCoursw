@@ -4,7 +4,7 @@
 
 **Bottom line:** A video call with my daughter was cut off by a siren, and the only word back was "Fine."
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Frequencies, call procedures and signal details are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Frequencies, call procedures and signal details are withheld.
 
 ## The Reality on the Ground
 
@@ -42,13 +42,11 @@ At ten minutes there was a message. One word. *Fine.*
 
 A child's face, a rabbit on a screen, and a single word back: Fine.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 The call got cut by a siren and I got one word back. If you've got a family member who's somewhere unsafe, agree on a single word that means I'm okay. Use it. It's the kindest thing you can do for each other.
 
 **Pass it on:** "Fine. One word, and then I could breathe."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 64 — Notes: Mid-Call
@@ -59,4 +57,4 @@ There isn't a family in this country that hasn't had a call cut in half by a sir
 
 If you've ever had to hang up on someone you love, you understand us better than you think.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

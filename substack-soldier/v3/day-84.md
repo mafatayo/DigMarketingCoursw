@@ -4,7 +4,7 @@
 
 **Bottom line:** We wrote letters to the children who'll live after this and sealed them in a tin.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -66,13 +66,11 @@ We sealed the tin with a strip of pink duct tape. Zenko put it on the highest sh
 
 Letters in a biscuit tin sealed with pink tape, to be opened in a classroom.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 We sealed letters to children in a biscuit tin. Write one to a child you'll never meet. Seal it. Put the date on it. Give it to a teacher or a library. It might be read in fifty years.
 
 **Pass it on:** "If you're reading this in a room with a window and no siren, I hope someone told you it was a long time ago."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 84 — Notes: For the Child Who Opens the Tin
@@ -83,4 +81,4 @@ If you're reading this in a classroom, in a country with no sirens, I hope someo
 
 If someone didn't, tell them.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

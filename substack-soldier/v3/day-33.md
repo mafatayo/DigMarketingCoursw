@@ -4,7 +4,7 @@
 
 **Bottom line:** The first real cold arrived; Halyna counts our toes, and the rules are layers and dry feet.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -48,13 +48,11 @@ I thought, not for the first time, about the other side. About men in holes like
 
 A nurse counts toes before she sleeps. Soup and wet wool make the dugout a home.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 They freeze cities on purpose and call it strategy. If you're somewhere warm, check on one older neighbor this week and ask if their heating works. Then, if you give anywhere, give to a group that gets blankets and fuel to people. Ask what they spend per household.
 
 **Pass it on:** "To freeze a city is a decision."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 33 — Notes: Cold as a Weapon
@@ -65,4 +63,4 @@ They hit the power stations in winter. That isn't a rumor in the dugout, it's ar
 
 I would like someone to say clearly, in the rooms where these things are said, that to freeze a city is a decision.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

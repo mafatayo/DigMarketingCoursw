@@ -4,7 +4,7 @@
 
 **Bottom line:** One month in, I'm frightened, clear-headed, and not the man who stood at that bus stop.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -55,13 +55,11 @@ I laughed, a real one, a big one. It rolled out across the frost. We went down f
 
 A spoonful of extra sugar in the tea is how a section marks thirty days.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 One month in, I can tell you what I want. Not pity. Attention. Pick one organization you trust, read its last annual report, and decide if you'll support it. Then tell one friend you did. That's how it spreads.
 
 **Pass it on:** "We want attention. Pity expires in a week."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 30 — Notes: What We Want
@@ -72,4 +70,4 @@ People ask what we want. Not pity. Pity expires in a week.
 
 We want attention, which is slower and harder to give. We want you to keep looking. We want the people who decide things in rooms to remember that the phrase "the situation in Ukraine" means a woman on a landing carrying two bottles of water.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

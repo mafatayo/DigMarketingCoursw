@@ -4,7 +4,7 @@
 
 **Bottom line:** The world is tired of the headlines, and I'm angrier about that than I'd like to be.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ I said that last part more quietly than I meant, to the page, in the dark, and t
 
 A woman says she doesn't need to be famous, she needs to be remembered.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I'm angrier about the headlines than I'd like. Do something small and boring, subscribe to one reliable source, and read one full report a week. Don't doomscroll. Hold one story. Hold one name.
 
 **Pass it on:** "Don't let the people become weather."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 74 — Notes: Don't Let Us Become Weather
@@ -63,4 +61,4 @@ When the war becomes background, the people in it become background too. I under
 
 But a woman on a landing with two bottles doesn't become weather because the news changed. Keep one story. Keep one name.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

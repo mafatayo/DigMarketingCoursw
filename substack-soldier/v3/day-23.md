@@ -4,7 +4,7 @@
 
 **Bottom line:** Motor revived our dying generator, which runs the radio that keeps us alive.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -56,13 +56,11 @@ I lay awake and listened to it run. Chug, chug, chug. A very small, very stubbor
 
 Two hours, a toothbrush and a lot of quiet profanity. The lamp comes on and the dugout cheers.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A generator is a limb. If you can, support the groups that fund power for clinics and hospitals. Ask them how much goes to fuel, they'll tell you, and the good ones are happy to.
 
 **Pass it on:** "Two hours, a toothbrush and a washer cut from my watch strap."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 23 — Notes: Maternity
@@ -73,4 +71,4 @@ One of the maternity wards in a city I won't name has moved to its own basement.
 
 I think about the first thing those children hear. It would be nice if it were a voice.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

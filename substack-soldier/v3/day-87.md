@@ -4,7 +4,7 @@
 
 **Bottom line:** After eighty-seven days, what's left is small decency, kitchens, and a wife who counts too.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -58,13 +58,11 @@ Motor read over my shoulder this morning, silently, like a very large owl. "Add 
 
 A wife says: I've been counting too.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I believe in small decency, kitchens, and a wife who counts too. Tell someone near you what you believe, in a sentence, out loud. Ask them theirs. Don't argue.
 
 **Pass it on:** "Stop letting 'tragedy' be the word. Say who did it."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 87 — Notes: What I Ask
@@ -75,4 +73,4 @@ Stop treating the civilians as the background. Stop letting "tragedy" be the wor
 
 Say who did it. Say whose home it was. And say it again next month.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

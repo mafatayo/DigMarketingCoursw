@@ -4,7 +4,7 @@
 
 **Bottom line:** A nineteen-year-old replacement arrived in the rain, and Motor gave him Pasha's bunk.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -66,13 +66,11 @@ I lay there awake. People say a unit closes round a gap like water. But what I t
 
 A boy salutes by mistake, apologizes to the dog, and is fed before he is questioned.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Yaroslav arrived in the rain and got fed before he got questioned. If you know somebody who's new, a newcomer in your town, a refugee, a boy starting something scary, feed them first. Then ask.
 
 **Pass it on:** "Feed him first. The rest can wait."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 18 — Notes: Who Has a Roof
@@ -83,4 +81,4 @@ In the first week of the rain, I thought about the houses with no roof. There ar
 
 If you ask the people who deliver aid what's requested first, they say it isn't food. It's plastic sheeting. It's a roof.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

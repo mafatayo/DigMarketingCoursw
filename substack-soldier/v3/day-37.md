@@ -4,7 +4,7 @@
 
 **Bottom line:** A supply driver explained that one loaf of bread takes seven people, and warned that ammunition is shrinking.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ Oleh left at dawn. I stood on the steps and watched his battered truck, loaded t
 
 A sergeant does sums three times and crosses out each number.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A loaf of bread is seven people. So the next time you're in a supermarket, thank the person stocking the shelves. And if you want to help a hungry town, give to a food charity with audited accounts, they can tell you exactly where a month's flour goes.
 
 **Pass it on:** "If I don't bring the bread, you don't eat. If you don't eat, you don't fight."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 37 — Notes: Bread
@@ -67,4 +65,4 @@ A town of forty thousand can run out of flour in a week if the road closes. Nobo
 
 I've seen a man give up his place for a woman with a pram, and then, ten minutes later, give up his own bread.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

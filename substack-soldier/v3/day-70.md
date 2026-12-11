@@ -4,7 +4,7 @@
 
 **Bottom line:** We rarely argue politics; Yaroslav is angry at leaders who've never carried water.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -60,13 +60,11 @@ He laughed, thinly. "That's not Plutarch."
 
 A nineteen-year-old promises to be bitter with his boots on.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Yaroslav is angry at leaders who've never carried water. If you vote, find out what yours have actually done for people they've never met, and tell one other person. That's what we mean by accountability.
 
 **Pass it on:** "Be bitter if you have to. But be bitter with your boots on."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 70 — Notes: Accountability
@@ -77,4 +75,4 @@ The country has asked for a lot and has the right to ask for something back: hon
 
 A soldier can obey and still say what he sees. It's the only way anything gets better.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

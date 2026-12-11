@@ -4,7 +4,7 @@
 
 **Bottom line:** We made Bohdan a biscuit cake for his birthday, and I understood that he is the man most likely to be targeted.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -52,13 +52,11 @@ I didn't say it. I ate the cake.
 
 The cake was crushed biscuits and a power-cut candle. The section knew exactly who needed the most looking after.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Bohdan is the one they'd go for, and I knew it over cake. If you want to do something, don't do the loud thing. Share this with one person who can't stop scrolling past the war, and ask them to read the whole thing.
 
 **Pass it on:** "Someone had to be the one who flew. Everyone else knew who needed looking after."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 17 — Notes: Candles
@@ -69,4 +67,4 @@ A mother in a basement shelter made her daughter a birthday cake out of biscuits
 
 It's the same cake we make. It tastes the same in every shelter.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

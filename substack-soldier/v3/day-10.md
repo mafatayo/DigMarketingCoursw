@@ -4,7 +4,7 @@
 
 **Bottom line:** A quiet day is the hardest kind, because the mind gets loud, and a loose wire nearly broke me.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ I laugh. Out loud, alone, in a field. I laugh till my eyes water and then I sit 
 
 A loose wire in the wind breaks one man and gets a laugh from everyone else.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A quiet day is the loudest one. If you live where it's quiet, spend ten minutes reading about how aid actually reaches civilians in a war, and share one thing you learned. Most people don't know how it works. You could be the one who tells them.
 
 **Pass it on:** "Quiet isn't peace. It's attention."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 10 — Notes: Good Days
@@ -67,4 +65,4 @@ An old woman I met keeps a calendar on her wall and puts a small cross on the da
 
 She had eleven that month. She showed me. She was pleased.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

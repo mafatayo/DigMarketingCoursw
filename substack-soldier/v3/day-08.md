@@ -4,7 +4,7 @@
 
 **Bottom line:** A shell landed thirty meters away and Motor knocked me flat; nobody was hurt.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -48,13 +48,11 @@ I couldn't hear in my left ear until the next morning. Zenko wore the glasses cr
 
 Cracked glasses and a joke about a more balanced view are how a section absorbs a near miss.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Get down first, think after. It's good advice for more than shells. If you're someone who can drive, or lift, or knows how to fix a roof, find out which local group is helping people who've fled a war. They need hands more than they need your opinion.
 
 **Pass it on:** "The mud doesn't care about heroes. It cares about who helps pull the boot out."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 8 — Notes: A Field You Can't Plow
@@ -65,4 +63,4 @@ The mud is on farmland. In the spring the farmers can't reach their own fields, 
 
 A man told me he's been carrying seed in his coat for a year. He doesn't know where to put it.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

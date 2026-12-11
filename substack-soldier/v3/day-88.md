@@ -4,7 +4,7 @@
 
 **Bottom line:** This is the closest I can come to telling you what it's like.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ That's the closest I can come. If you're someone who's never been, who watches f
 
 A list of small things that add up to what it is like.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 The nearest I can come to telling you is a list. Now do something unusual: ask someone who's lived through a war what they ate that week. Then listen to the whole answer.
 
 **Pass it on:** "Stay human. Stay curious. Stay kind. And carry the water."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 88 — Notes: Ask Us
@@ -63,4 +61,4 @@ You ask what it's like. Try asking what the children are eating. Or what the old
 
 You'll learn more from the answer.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

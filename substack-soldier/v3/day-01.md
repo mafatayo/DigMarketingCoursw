@@ -4,7 +4,7 @@
 
 **Bottom line:** The call came at 4:50 a.m., and I left for the front with half a cup of my wife's tea still on the kitchen table.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -42,13 +42,11 @@ It was only at the second stop that I remembered the tea. I'd left about half of
 
 Nobody says the big sentence. The last words in a doorway are about food and a collar.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I left that tea on the table and I still wonder who drank it. If you read this and thought of someone in a corridor tonight, here's what I'd do: give a little to the Red Cross or UNHCR, or to any aid group whose accounts you can actually read. Don't give to a stranger's link. I don't have one.
 
 **Pass it on:** "A six-year-old has a favorite wall in the hallway. Picture that when you read 'the situation.'"
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 1 — Notes: The Corridor
@@ -59,4 +57,4 @@ Almost every flat in my city has a corridor with a mattress folded against the w
 
 Nobody planned a country where a six-year-old has a favorite wall. I'm not writing this to be pitied. I'm writing it so that the next time you read the word "situation," you picture a hallway with no windows and a flashlight on a hook at the height of a child.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

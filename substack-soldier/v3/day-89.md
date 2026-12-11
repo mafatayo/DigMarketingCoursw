@@ -4,7 +4,7 @@
 
 **Bottom line:** Answers to your questions: you keep going by doing the next thing.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ Halyna has asked me to add one more. *Wash your hands.* She says she has receive
 
 A nurse adds one more answer: wash your hands.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 You sent me questions, and I answered as honestly as I could. If you've got a question for somebody who's lived something hard, ask it gently and be ready for a short answer. Don't push.
 
 **Pass it on:** "You keep going by doing the next thing."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 89 — Notes: Two More
@@ -67,4 +65,4 @@ You sent me questions, and I answered as honestly as I could. If you've got a qu
 
 *Do you want peace?* More than anyone you'll meet. And I'd like it to be the kind that doesn't have to be fought again.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

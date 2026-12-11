@@ -4,7 +4,7 @@
 
 **Bottom line:** Some of us are furious about theft, and Halyna ran out of the bandages she needed.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ On the night of the rumor, Vira said something that stuck. "I've decided to be i
 
 A medic does the sum of who she can save with what she has.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Halyna ran out of the one bandage she needed. If you donate to anyone, ask for a receipt and read it. And if a group can't tell you where a pound went, give to one that can.
 
 **Pass it on:** "Where did the money go? Ask. It isn't rude."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 72 — Notes: Receipts, Again
@@ -63,4 +61,4 @@ Where did it go? That's the question every honest person asks. It isn't an insul
 
 The civilians who gave their wages deserve a receipt. So do the dead.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

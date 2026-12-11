@@ -4,7 +4,7 @@
 
 **Bottom line:** An old man told us why he stayed in a half-empty village, and how many of his neighbors left.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ On the walk back none of us said much. Bohdan, ahead of me, was carrying a jar o
 
 Walnuts, a bottle and a dog under the table: a kitchen with a plastic sheet for a window.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 There were twenty-six families on that road and eleven left. Look up how many of your neighbors came from a war. Then take one of them a meal, or help with a form. It's rarely about money.
 
 **Pass it on:** "Eleven of twenty-six. Somebody should count."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 20 — Notes: Eleven
@@ -63,4 +61,4 @@ There were twenty-six families on that road last spring. Eleven now. The old man
 
 Somebody should be responsible for counting who left and who stayed and who couldn't do either. I would like that person to be paid and to be thanked. I would like them to be listened to.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

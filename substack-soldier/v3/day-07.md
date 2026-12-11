@@ -4,7 +4,7 @@
 
 **Bottom line:** Sunday was quiet until four men carried a wounded man past me, the first I saw in six days.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ Three each. It wasn't a good breakfast; it was a breakfast. Vira, with her mouth
 
 Shaving on Sundays and an argument about lunch are how the section stays itself afterward.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A man was carried past my door on a blanket and I never learned his name. If you want to do something, learn who in your town runs a blood drive and book a slot. It's the one gift you can give that goes straight to a stranger's arm.
 
 **Pass it on:** "Somebody walks beside the stretcher and keeps talking. Be that person."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 7 — Notes: Basement Sunday
@@ -63,4 +61,4 @@ They hold services in the basement of a ruined church now. Forty people, a pries
 
 I think that's the most Ukrainian thing I've heard: a congregation that has learned to pray under the volume of the war.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

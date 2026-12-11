@@ -4,7 +4,7 @@
 
 **Bottom line:** A foreign aid pallet brought warm kit and a kind note, but not enough of the one thing that matters most.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -44,13 +44,11 @@ Then he lifted a woolen hat from the sack, turned it over in his big hands, and 
 
 A sergeant puts on a hat that is too small and says: Not a word.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A foreign pallet arrived with warm kit and a kind note and not enough of the one thing we needed. If you organize a donation drive, ask the receiving group what they actually need before you buy a thing. It's the difference between help and noise.
 
 **Pass it on:** "It matters. It also isn't enough. Both are true."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 73 — Notes: Pallets
@@ -61,4 +59,4 @@ A stranger sent warm underwear. A parliament voted something. A truck turned up.
 
 It matters. It also isn't enough. Both are true.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

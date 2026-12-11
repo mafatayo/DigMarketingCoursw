@@ -4,7 +4,7 @@
 
 **Bottom line:** My callsign came from a nervous radio check that made the whole net laugh, before a very different message that night.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Frequencies, call procedures and signal details are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Frequencies, call procedures and signal details are withheld.
 
 ## The Reality on the Ground
 
@@ -52,13 +52,11 @@ I looked at Vira. She was sitting very still with her hand flat on the set.
 
 The net that laughs in the evening reads out a list at two in the morning.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Vira never says she can't find out. If somebody near you is waiting for news from a place that's gone quiet, sit with them. You can help find the right contact, the Red Cross runs a tracing service, and a call alone is worth a lot.
 
 **Pass it on:** "Someone's mother is looking at her phone every ten minutes."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 16 — Notes: The Net at Night
@@ -69,4 +67,4 @@ The net carries more than us. Some nights a woman from a village calls the first
 
 Vira answers every one. She has a rule: she never says "I can't tell you." She says, "I'll find out," and then she finds out, even when the answer isn't one she wants to give.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

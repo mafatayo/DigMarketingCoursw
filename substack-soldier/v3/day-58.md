@@ -4,7 +4,7 @@
 
 **Bottom line:** Lidiya, the borshch driver, learned Bohdan was gone and took off her headscarf.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Routes, vehicle types and handover points are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Routes, vehicle types and handover points are withheld.
 
 ## The Reality on the Ground
 
@@ -74,13 +74,11 @@ When she left she gave each of us a hard look and a hard pinch on the cheek, eve
 
 She takes off her headscarf for the one who isn't there.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Lidiya wouldn't give her name and she took off her headscarf for a boy she'd met once. Find the person in your area who cooks for strangers and volunteer one evening. Don't make it an event. Just peel potatoes.
 
 **Pass it on:** "I don't know what else to do with a very large pot."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 58 — Notes: The Other Army
@@ -91,4 +89,4 @@ Grandmothers, taxi drivers, bakers, students, seamstresses. They haven't been is
 
 If this ends, history should say they won it.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

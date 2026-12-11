@@ -4,7 +4,7 @@
 
 **Bottom line:** Snow came, there are fewer of us, and for one hour the field was a clean page.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Place names, unit designations, dates and exact timings are withheld or altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Place names, unit designations, dates and exact timings are withheld or altered.
 
 ## The Reality on the Ground
 
@@ -36,13 +36,11 @@ I put the mug on a sandbag. There was a little skin of ice on it by the time I c
 
 For an hour the field is a clean page, and then someone needs wood.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 For one hour the field was a clean page. If it snows where you are, go out in it before anyone walks on it. Then knock on one neighbor who might not be able to dig out. It's the same job.
 
 **Pass it on:** "The war seemed to have been taken somewhere far off and put to sleep."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 61 — Notes: Snow in the City
@@ -53,4 +51,4 @@ In the city the snow is beautiful and it's a problem. The radiators don't work. 
 
 A volunteer goes door to door with soup. She has the key to forty flats.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** A nine-year-old drew tanks and knew far too much about them, so I drew him a fox.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -78,13 +78,11 @@ I said I thought so. I'm trying to believe it.
 
 A fox on a clean page is a small exchange between a soldier and a child.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I drew him a fox because I couldn't draw him a different world. If you can, give some time to a group that does art with children who've been through war. They exist in a lot of cities and they're always short of paper.
 
 **Pass it on:** "By the sixth week, one boy drew a dog."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 22 — Notes: Drawings
@@ -95,4 +93,4 @@ A teacher in a refugee center told me that in the first week the children all dr
 
 By the sixth week, one boy drew a dog. His teacher kept it. She says it's the most important thing she's been given.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

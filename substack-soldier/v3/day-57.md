@@ -4,7 +4,7 @@
 
 **Bottom line:** A donation truck brought the right batteries, and Yaroslav realized they were Bohdan's.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -54,13 +54,11 @@ We didn't, of course. But I wrote one note and taped it to the lid of the next b
 
 A case of the right batteries, and a boy who knows whose they were.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Somebody drew a smiling sun on the lid of a crate. If you pack a box for anyone, a food bank, a shelter, a refugee family, draw a sun on it. And ask the receiving group what they need first. Don't guess.
 
 **Pass it on:** "Someone folded these socks on a Tuesday evening. That's the part the war can't touch."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 57 — Notes: What's in the Box
@@ -71,4 +69,4 @@ Someone drew a smiling sun on the lid of a crate. Someone packed a tangerine int
 
 That is the thing the war can't touch.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** A three-day phone ban made us calmer, then Vira announced that the neighbors had been hit.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Frequencies, call procedures and signal details are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Frequencies, call procedures and signal details are withheld.
 
 ## The Reality on the Ground
 
@@ -40,13 +40,11 @@ Behind me in the dugout I heard Vira say, to nobody, in a voice with nothing in 
 
 Nobody wants the phones back. They want the people in them.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Three days without phones and then thirty-seven messages. If you know a family waiting for news, call them and say nothing important. Just be there on the line. You'd be amazed what that does.
 
 **Pass it on:** "Silence from the front is a mother's worst hour."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 45 — Notes: Silence
@@ -57,4 +55,4 @@ When we go quiet on the phones, someone's mother is looking at hers. She does it
 
 If you know a family waiting for a call, call them. Don't say anything. Just call.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

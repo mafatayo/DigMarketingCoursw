@@ -4,7 +4,7 @@
 
 **Bottom line:** Journalists came, and I said Bohdan's name on camera.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ But I'd said his name on camera, and I don't think I'd have said it otherwise. I
 
 A soldier says the dead man's name on camera.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Reporters came, and I said his name on camera. If you read the news, read one story this week all the way through, to the end, and look for the ordinary detail. Then tell somebody what you noticed.
 
 **Pass it on:** "A name misspelled is a second death. Check it."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 52 — Notes: To the Journalists
@@ -63,4 +61,4 @@ Ask the ordinary question. What was the bread like? What did the child say? Wher
 
 And please get the names right. A name misspelled is a second death.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

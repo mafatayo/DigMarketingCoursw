@@ -4,7 +4,7 @@
 
 **Bottom line:** Mail brought socks, a drawing, and news of a cracked window that my wife buried between the eggs and the tap.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -38,13 +38,11 @@ I wore the socks to bed. They were far too hot. I wore them anyway.
 
 Everyone goes quiet when the names are read. Nobody reads anyone else's letter.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Mail still matters here. So send one, not to us, to anyone you've been meaning to write to. A letter has a different weight than a text. If you want to give money, give to a registered humanitarian charity whose accounts you've read, and keep the receipt.
 
 **Pass it on:** "Letters are for the things that can wait. That's why they hold the things that can't."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 6 — Notes: Mail Is for What Can Wait
@@ -55,4 +53,4 @@ A nurse told me that families phone with the news that can't wait, and write wit
 
 Half the country is writing letters like that now. A tap fixed. A window taped. *I'm okay.* The hard sentence goes between the eggs and the weather.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** Yaroslav lost his bag, we replaced it, and Motor walked back into the dark for his mother's letters.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -56,13 +56,11 @@ Then he hummed his four bars until he fell asleep.
 
 Socks from one, a razor from another, a scarf from a third. The letters can't be replaced.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Motor walked into the dark for a bag of letters. What's the one thing you'd walk back for? Write it down and tell someone. Then scan the photographs and keep a copy somewhere. Do it this weekend.
 
 **Pass it on:** "Everything can be replaced except the things with a voice in them."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 46 — Notes: What You Take
@@ -73,4 +71,4 @@ When families evacuate they have an hour. People take documents, medicine, the c
 
 You can replace everything. You can't replace the glasses.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

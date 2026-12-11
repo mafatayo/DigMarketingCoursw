@@ -4,7 +4,7 @@
 
 **Bottom line:** A dropped tray sent me under a café table in front of my oldest friend.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -74,13 +74,11 @@ He paid. He tipped too much, I noticed, and said nothing. At the door he hugged 
 
 A friend reaches under a table and says: It's only a tray.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A dropped tray put me on the floor of a café. If someone near you flinches, say it's okay and change nothing about the room. Then ask if they want to sit somewhere quieter.
 
 **Pass it on:** "Please be patient with the ones who flinch."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 69 — Notes: The Injury You Can't Bandage
@@ -91,4 +89,4 @@ Nobody in the café saw anything wrong with me. I was a man who'd dropped someth
 
 There are tens of thousands of us in this country. Please be patient with the ones who flinch.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

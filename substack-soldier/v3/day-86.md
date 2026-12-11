@@ -4,7 +4,7 @@
 
 **Bottom line:** Zenko lived, five names went into the notebook, and his granddaughter was born the same week.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
 
 ## The Reality on the Ground
 
@@ -48,13 +48,11 @@ It was the nearest thing to a laugh any of us had. We gave it a minute.
 
 A birth and a death in the same hour, on the same piece of paper.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A birth and a death in the same hour, on the same piece of paper. If you've got news, good or bad, don't sit on it. Tell someone you love, and ask if they'll tell someone else.
 
 **Pass it on:** "Two lists, soldiers and civilians. The second one isn't shorter."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 86 — Notes: Two Lists
@@ -65,4 +63,4 @@ Halyna keeps one list of soldiers and one of civilians. I asked why. She said, "
 
 It isn't. It never has been. I'd like that known.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

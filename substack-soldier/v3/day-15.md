@@ -4,7 +4,7 @@
 
 **Bottom line:** On the middle watch I thought about my father, beehives, and what happens to a razor left on a shelf.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ He took the blanket, which I hadn't offered, and I went down into the warm. The 
 
 The thinking hours are about home. A hedgehog on the wire is the night's only contact.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I wrote that Notes piece to the man at the screen because I couldn't think what else to do with it. If it got to you, pass it on. Some of the people who need to read it won't, but one of them might read it because you sent it.
 
 **Pass it on:** "It was never an enemy. It was always just a person standing somewhere."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 15 — Notes: To the Man at the Screen
@@ -63,4 +61,4 @@ You have a mother, too. I know you do. I don't forgive you, and I'm not asking t
 
 It is a field. A road. A man with a mug. It was never an enemy. It was always just a person standing somewhere.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

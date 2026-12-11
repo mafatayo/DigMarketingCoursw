@@ -4,7 +4,7 @@
 
 **Bottom line:** The thaw uncovers what winter hid; Zenko and I found a body at the edge of a field.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -58,13 +58,11 @@ She'd gone very quiet. When I asked, she said that every spring she thinks of th
 
 A stake and a strip of red cloth. A nurse says it is the part nobody puts in the news.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Zenko and I found a body at the edge of a field and marked it with red cloth. I won't say more. If you want to help the people whose job that is, look for groups that search for the missing and give names back. Ask what they need first.
 
 **Pass it on:** "Slow people with notebooks, walking fields. That's what peace will look like."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 76 — Notes: What the Thaw Gives Back
@@ -75,4 +73,4 @@ Every spring there are people whose job is to walk the fields with notebooks. Vo
 
 If you want to know what peace is going to look like here, it looks like that: patient people with notebooks, walking slowly.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

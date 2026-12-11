@@ -4,7 +4,7 @@
 
 **Bottom line:** I'm keeping a ledger of names, and everyone has started adding theirs.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -42,13 +42,11 @@ It's arithmetic, not a wish. Everyone in this book was a person who thought they
 
 Everyone adds a name, in their own handwriting.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 We keep a ledger of names, and everyone started adding theirs. Make a list of the people who've shaped you who are gone. Put it somewhere you'll see it. Then tell somebody one thing about each of them.
 
 **Pass it on:** "A name is a small unbreakable thing."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 55 — Notes: The Names
@@ -59,4 +57,4 @@ There's a list somewhere of the civilians who died. It's very long. I'm told it'
 
 Pick one. Say it aloud. It's the least anyone can do.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

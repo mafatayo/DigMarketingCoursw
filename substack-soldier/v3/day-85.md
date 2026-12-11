@@ -4,7 +4,7 @@
 
 **Bottom line:** A massive attack hit the position, and Zenko was wounded carrying a boy to cover.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -58,13 +58,11 @@ Halyna had him. She'd had him for ten seconds already. She was saying his name a
 
 A teacher says: Gentleman, I appear to have been a poor student of cover.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I won't say what that night cost. If you were moved by it, here's the one thing I'd ask: go and find out what the civilians in the cellars went through that night. Read one account by someone who was there, and pass it on.
 
 **Pass it on:** "Civilians in the cellars were in that night too."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 85 — Notes: Shelter Count
@@ -75,4 +73,4 @@ In the cities that same night, in the cellars and the metro, there were people w
 
 Nobody wrote about them. They are the war too.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

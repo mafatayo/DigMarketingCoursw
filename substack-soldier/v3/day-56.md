@@ -4,7 +4,7 @@
 
 **Bottom line:** At 5:40 every morning I make the first tea; this morning I poured two mugs.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -44,13 +44,11 @@ And he did, softly, the four bars drifting out across the frozen field. The sun 
 
 The first tea is poured twice. One mug is left on a sandbag.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I pour two mugs at 5:40 and drink one. If you've got a morning ritual, share it with someone who needs one. A person who's lost something often needs a routine more than advice.
 
 **Pass it on:** "The first sip, and nothing else until it's done."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 56 — Notes: Opening
@@ -61,4 +59,4 @@ The bakery in the town opens at six. It opened the week the glass went, and the 
 
 She's the most important person in the city.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

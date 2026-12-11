@@ -4,7 +4,7 @@
 
 **Bottom line:** I got a hot shower, and I felt guilty about it after passing a destroyed school.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Routes, vehicle types and handover points are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Routes, vehicle types and handover points are withheld.
 
 ## The Reality on the Ground
 
@@ -40,13 +40,11 @@ When I came into the dugout Vira sniffed the air and said, "Lemon. Fine. Lys can
 
 Ten clean minutes and a stranger's cigarette: the point of rest in one gesture.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Ten minutes of hot water was somebody's whole morning. If your town has a shelter for people who've fled something, find out if they need towels and soap. They almost always do, and nobody ever thinks of it.
 
 **Pass it on:** "One shower is a driver, a boiler and a risk. Ten minutes under it is the point of everything."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 11 — Notes: Water Upstairs
@@ -57,4 +55,4 @@ In the towns the shower isn't hot either. In some buildings there's no water at 
 
 If you want to know what this war is, don't picture a battlefield. Picture a woman of seventy-eight on a landing with two bottles.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

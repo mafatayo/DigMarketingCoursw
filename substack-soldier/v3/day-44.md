@@ -4,7 +4,7 @@
 
 **Bottom line:** Exhaustion made me put salt in my tea; we're on double watch because the neighbors are under pressure.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Positions, orientation of the line and distances are altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Positions, orientation of the line and distances are altered.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ I found out afterward that during those eleven hours the others had gone to the 
 
 A nurse enforces sleep as if it were a military operation.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I drank salt in my tea. Sleep is equipment. If you've got someone near you who's running on nothing, a new parent, a night-shift nurse, take over one thing so they can sleep. Don't make it a big gesture.
 
 **Pass it on:** "Nobody on the line or off it slept."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 44 — Notes: Nobody Slept
@@ -63,4 +61,4 @@ The tiredness isn't only in uniform. Every shelter has its zombies, people in co
 
 It's a national condition. I'm proud of it and I would pay everything to end it.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

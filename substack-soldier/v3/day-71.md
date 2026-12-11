@@ -4,7 +4,7 @@
 
 **Bottom line:** We argue about kettles and, sometimes, orders we think are wrong, and we still do the job.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ I've started keeping a tally of what we agree on. It's long. It includes: tea, d
 
 A sock and a joke settle a long dispute about a kettle.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 We argued about a kettle and sometimes about orders and then did the job anyway. Tell somebody this week that you disagree with them and you'll still help. Then help.
 
 **Pass it on:** "I disagree with you completely. And I'd give you my last sock."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 71 — Notes: What We Argue About
@@ -67,4 +65,4 @@ We argue about what the army should do. It's not a failure of unity. It's a coun
 
 That's the thing worth defending.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

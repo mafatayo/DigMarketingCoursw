@@ -4,7 +4,7 @@
 
 **Bottom line:** Bohdan's bridge sketch is on our wall, and we agreed to build it after.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ I should say that none of us said who'd begun it. We left the bridge in the cent
 
 A drawing in a notebook gets pinned to a wall, in the middle, at eye level.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Bohdan drew a bridge and we pinned it in the middle of the wall. If you build, design, wire, or fix, offer an evening to a local group that's collecting skills for rebuilding. Many are looking and don't know where to find you.
 
 **Pass it on:** "An arch is the oldest hope. Every arch says we shall cross this."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 82 — Notes: Who Builds the Bridge
@@ -63,4 +61,4 @@ Bohdan drew a bridge. I'd like it built. And I'd like the people who build it to
 
 It's the same thing I want for everyone.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

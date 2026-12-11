@@ -4,7 +4,7 @@
 
 **Bottom line:** A basement library keeps a gap on its shelf for the readers who don't return.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -54,13 +54,11 @@ I promised her I'd try.
 
 A gap on the poetry shelf for the readers who don't return.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 The library keeps a gap on the shelf for the ones who don't return. If you've got a book you love, give it to someone and tell them why. Don't ask for it back.
 
 **Pass it on:** "There are shelves like that in every kitchen here."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 24 — Notes: The Gap
@@ -71,4 +69,4 @@ Mrs. Olena keeps a gap on the poetry shelf for the ones who don't bring the book
 
 There are shelves like that in every kitchen in this country. A coat on a hook. A cup nobody uses. A chair nobody takes.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** Vira holds the net together under heavy jamming and has not cried once.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Frequencies, call procedures and signal details are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Frequencies, call procedures and signal details are withheld.
 
 ## The Reality on the Ground
 
@@ -54,13 +54,11 @@ I notice something else, too. She's the only person in the dugout who hasn't cri
 
 She works frequencies for four hours and has not cried once.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Vira has not cried once. I think she's saving it, and I think she knows how much. Notice the one person at work or home who never complains. Ask them how they're doing. Then wait for the answer.
 
 **Pass it on:** "Arguing is for people with time. I have a radio."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 40 — Notes: Magpie
@@ -71,4 +69,4 @@ Vira has a sister in a city under the line. They talk every Sunday for four minu
 
 Women in this war are doing everything that men are doing and also this, the Sunday call, the list.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

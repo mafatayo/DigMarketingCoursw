@@ -4,7 +4,7 @@
 
 **Bottom line:** One enemy drone stopped our tea for forty minutes, and the kettle rule is the only one everybody obeys.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Place names, unit designations, dates and exact timings are withheld or altered.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Place names, unit designations, dates and exact timings are withheld or altered.
 
 ## The Reality on the Ground
 
@@ -34,13 +34,11 @@ What I haven't worked out is who the column "if they're bored" is for.
 
 The kettle rule, whoever empties it fills it, is the only one nobody breaks.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 The war decides who gets to cook, even for grandmothers. If you can afford one thing this week, cook a meal for somebody who can't, a neighbor, someone newly arrived from a war, and sit down with them while they eat it.
 
 **Pass it on:** "Smoke is a signal. Even a kettle is a decision."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 4 — Notes: Smoke
@@ -51,4 +49,4 @@ A woman in the village told us she doesn't light her stove in the daytime now. S
 
 That is one more thing the war decides: who gets to cook. It decides it for a woman who has never fired anything.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

@@ -4,7 +4,7 @@
 
 **Bottom line:** The grid went dark, we told stories by candle, and for one minute I hated whoever ordered it.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Equipment counts, stock levels and supply routes are withheld.
 
 ## The Reality on the Ground
 
@@ -46,13 +46,11 @@ Then I thought of the strikes, and who had ordered them, and what for, and that 
 
 A candle, stories and a clear sky. And a number to call when the bars return.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I hated whoever ordered the strike for about a minute. It didn't last. What lasts is the question of who's in the dark right now. Check on someone in your own city who's in the dark, a power cut, a hospital, a flat with no heat. Go knock.
 
 **Pass it on:** "Old people lie in dark flats listening to a fridge that isn't running."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 42 — Notes: A Cold Night
@@ -63,4 +61,4 @@ When the grid fails, the hospitals switch to generators and the generators have 
 
 At two a.m. in a city I love there are old people lying in the dark, in their coats, listening to a fridge that isn't running.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

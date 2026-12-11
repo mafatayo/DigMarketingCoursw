@@ -4,7 +4,7 @@
 
 **Bottom line:** My daughter asked me to promise I'd come back, and I couldn't; I returned to the front.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ I told him about the eggs.
 
 A child hands over a toy rabbit and says he has to come back too.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 My daughter said that wasn't a promise and she was right. If you've ever promised a child something you couldn't keep, call them or write to them tonight. Say you're sorry about it. Then tell them what you can promise.
 
 **Pass it on:** "He can go. But he has to come back, too."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 68 — Notes: Promises
@@ -67,4 +65,4 @@ A child asks you to promise. You say you'll try. She tells you it isn't a promis
 
 She's right. It's the oldest argument in the world and she wins it every time.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

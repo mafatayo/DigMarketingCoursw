@@ -4,7 +4,7 @@
 
 **Bottom line:** A letter from a child abroad made me lie kindly and say I was warm.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -38,13 +38,11 @@ Maria will never know. She'll go to school, forget, grow up, become a woman in a
 
 An eight-year-old's flower, and a kind lie about being warm.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 An eight-year-old wrote me a letter and I've kept it in my pocket since. If you teach, or if you've got a kid, have them write one to a child who's lived through a war. Charities and schools run exchanges. Ask yours.
 
 **Pass it on:** "Please be kind to everyone. Please play outside."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 29 — Notes: Dear Children
@@ -55,4 +53,4 @@ To the children who write to us from other countries: your teachers probably tol
 
 That's the front line, for you. It's a very real one.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

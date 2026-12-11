@@ -4,7 +4,7 @@
 
 **Bottom line:** We evacuated a wounded man by night, and he died in the van while Halyna kept talking to him.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Routes, vehicle types and handover points are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Routes, vehicle types and handover points are withheld.
 
 ## The Reality on the Ground
 
@@ -52,13 +52,11 @@ I never learned his name. I asked her, much later. She said she hadn't had time 
 
 He does not survive the ride, and the medic talks to him until the end.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 He didn't make it to the handover, and Halyna talked to him the whole way. If you want to honor that, learn who in your area trains volunteer drivers and medics, and offer a weekend. Ask them first what they actually need.
 
 **Pass it on:** "Somebody drives toward it. Everyone else goes away."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 35 — Notes: Volunteers Die Too
@@ -69,4 +67,4 @@ The drivers aren't soldiers. They have no helmets worth the name. Some of them h
 
 When you read about casualties and the number is "military," remember that there's a second list nobody keeps in the same place.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

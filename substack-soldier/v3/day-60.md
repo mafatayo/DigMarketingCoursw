@@ -4,7 +4,7 @@
 
 **Bottom line:** At sixty days I emptied my pockets, and I still wish I'd gone to Bohdan.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -48,13 +48,11 @@ I turned out the lamp. I could hear the ground, a long way off, doing whatever i
 
 A man empties his pockets because his head won't take stock.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 At sixty days I emptied my pockets and found everything I own. If you want to be useful this week, pick one thing you own that you don't need and give it to someone who does. Then tell them the story of it. It'll go further.
 
 **Pass it on:** "Keep looking. Ask the ordinary question. And remember both sides have mothers."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 60 — Notes: What I'd Ask
@@ -67,4 +65,4 @@ That you keep looking. That you ask for the ordinary details, the bread, the dog
 
 That's it. That's the whole appeal.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

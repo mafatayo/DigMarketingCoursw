@@ -4,7 +4,7 @@
 
 **Bottom line:** Taras was transferred out, nobody says goodbye here, and I've started counting the people who are gone.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Names of living people are altered; locations and unit details are removed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Names of living people are altered; locations and unit details are removed.
 
 ## The Reality on the Ground
 
@@ -60,13 +60,11 @@ I've kept a count since Bohdan. I mean of the people who aren't here. Pasha. Boh
 
 Nobody says goodbye. The guitar stays, and someone plays it badly.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Nobody says goodbye here, so we say see you. If someone near you is leaving, a colleague, a friend, a patient, say something true before they go. A plain sentence is enough.
 
 **Pass it on:** "I'm glad you're here. Say it now."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 54 — Notes: Stations
@@ -77,4 +75,4 @@ The railway stations are the saddest and the best places in the country. Women w
 
 Nobody says goodbye on the platform. They say "see you.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

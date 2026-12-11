@@ -4,7 +4,7 @@
 
 **Bottom line:** Our young lieutenant was wounded, and Yaroslav tied the tourniquet under his orders.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Medical details and casualty identities are limited to what a family would already know.
 
 ## The Reality on the Ground
 
@@ -54,13 +54,11 @@ Yaroslav washed his hands at the bucket for twenty minutes. I counted. Then Moto
 
 A wounded officer gives orders in a steady voice while a boy ties the strap.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Our lieutenant was wounded and a nineteen-year-old tied the strap. If you've got a kid who's learning something hard, be in the room. Don't help. Just be there when they get it right.
 
 **Pass it on:** "He gave orders in a steady voice with his arm in pieces."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 78 — Notes: What a Lieutenant Costs
@@ -71,4 +69,4 @@ A young man's arm. The use of it. Maksym will be fine, I'm told, in the way that
 
 Someone's mother will be told it's "not life-threatening." She'll hear everything else.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

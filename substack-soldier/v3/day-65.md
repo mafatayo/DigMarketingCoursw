@@ -4,7 +4,7 @@
 
 **Bottom line:** I got seven days' leave and felt shame at being the one who goes.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Routes, vehicle types and handover points are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Routes, vehicle types and handover points are withheld.
 
 ## The Reality on the Ground
 
@@ -52,13 +52,11 @@ The truck came round the bend with one headlight out.
 
 Who will feed the dog is the first question.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I felt shame at being the one who goes. If you're taking time off while someone near you can't, don't hide it. Just say thank you to whoever is covering for you, and then actually rest.
 
 **Pass it on:** "Who'll feed the dog? It was the first question."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 65 — Notes: What Leave Costs
@@ -69,4 +67,4 @@ Leave isn't only for the one who goes. It's a week of cooking, a week of tidying
 
 Whoever invented the leave pass should be asked to spend the last day.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

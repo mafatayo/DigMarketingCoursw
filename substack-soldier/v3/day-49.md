@@ -4,7 +4,7 @@
 
 **Bottom line:** A chaplain came and we said Bohdan's name aloud; it gave the grief somewhere to go.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ When he left he put a hand on each of our shoulders, one by one, and said someth
 
 Everyone says the name aloud, and it stops being a stone in the chest.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 We said his name aloud and the stone in my chest turned into a word in a room. If you've lost someone and never said their name out loud, do it tonight, to a person or a candle. Then let somebody say it back.
 
 **Pass it on:** "Say the name. Out loud. In a room."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 49 — Notes: Burying Together
@@ -65,4 +63,4 @@ We said his name aloud and the stone in my chest turned into a word in a room. I
 
 In a village near here, when someone dies, everyone brings a plank. That's how the coffin gets built. It's an old custom and it's the only thing that makes the numbers bearable: it isn't statistics, it's planks, and each one has a name written on the back.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

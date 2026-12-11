@@ -4,7 +4,7 @@
 
 **Bottom line:** A Canadian nurse brought bandages and learned the word for grandmother.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Routes, vehicle types and handover points are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Routes, vehicle types and handover points are withheld.
 
 ## The Reality on the Ground
 
@@ -50,13 +50,11 @@ In the morning Daniel looked ten years older. He drank his tea with both hands. 
 
 A nurse from Canada learns the word for grandmother, and leaves looking ten years older.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 A nurse from Canada came with bandages and said it was a small thing. It wasn't. If you can't come, learn what's actually requested: a lot of aid groups publish a current needs list. Send what's on it and nothing that isn't.
 
 **Pass it on:** "Small help, repeated ten thousand times, is exactly the right size."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 41 — Notes: What the World Can Do
@@ -67,4 +65,4 @@ A man from Canada came with bandages and said it was a small thing. It isn't. It
 
 If you can't come: write. Give. Share what is true, and ignore what isn't. That's the size of it.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

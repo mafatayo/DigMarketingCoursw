@@ -4,7 +4,7 @@
 
 **Bottom line:** I lied to my wife about how it is, told her a smaller truth, and a siren cut us off.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Frequencies, call procedures and signal details are withheld.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Frequencies, call procedures and signal details are withheld.
 
 ## The Reality on the Ground
 
@@ -56,13 +56,11 @@ I stood there a long while with the dead phone against my ear. Four hundred kilo
 
 A siren cuts the call. Both of them know what happens next.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 I lied to my wife and then told her a smaller truth, and a siren cut us off. If someone you love is far away, call them and tell them the true size of your day, not more and not less. It's a kindness.
 
 **Pass it on:** "I'm all right. Not fine. All right."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 51 — Notes: Four Hundred Kilometers
@@ -73,4 +71,4 @@ Almost every family here is split between a place and a phone. A father at the f
 
 Everyone is in at least two places. Everyone is tired from being both.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*

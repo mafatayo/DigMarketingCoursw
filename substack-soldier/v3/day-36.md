@@ -4,7 +4,7 @@
 
 **Bottom line:** Fear has a smell; Bohdan and I admitted it to each other, and I saw he's the one they'd go for.
 
-**OPSEC & Context:** *Fiction.* The narrator is a mobilized sound engineer serving in a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
+**OPSEC & Context:** I'm a sound engineer serving with a small drone-support section. Anything that could identify a place, a time or a person's unit has been changed.
 
 ## The Reality on the Ground
 
@@ -58,13 +58,11 @@ I lay there and didn't say any of it.
 
 Two men admit at two in the morning that neither is fine.
 
-## What You Can Do (This Is Not a Fundraiser)
+## What You Can Do
 
 Bohdan and I admitted at two in the morning that neither of us was fine, and it was the best conversation I had that month. Tell someone you trust the real size of it this week. You don't have to fix it. Just say it out loud.
 
 **Pass it on:** "Fear isn't the opposite of courage. It's the price."
-
-*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 36 — Notes: The Siren
@@ -75,4 +73,4 @@ A girl in a shelter asked me whether the sirens were angry. I said no. She asked
 
 I haven't heard one the same way since.
 
-*Dispatches from the Line is a work of fiction.*
+*From the fiction series Dispatches from the Line.*
