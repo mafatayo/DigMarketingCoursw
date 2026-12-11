@@ -46,6 +46,14 @@ That's the closest I can come. If you're someone who's never been, who watches f
 
 A list of small things that add up to what it is like.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The nearest I can come to telling you is a list. Now do something unusual: ask someone who's lived through a war what they ate that week. Then listen to the whole answer.
+
+**Pass it on:** "Stay human. Stay curious. Stay kind. And carry the water."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 88 — Notes: Ask Us
 

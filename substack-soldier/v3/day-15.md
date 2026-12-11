@@ -46,6 +46,14 @@ He took the blanket, which I hadn't offered, and I went down into the warm. The 
 
 The thinking hours are about home. A hedgehog on the wire is the night's only contact.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I wrote that Notes piece to the man at the screen because I couldn't think what else to do with it. If it got to you, pass it on. Some of the people who need to read it won't, but one of them might read it because you sent it.
+
+**Pass it on:** "It was never an enemy. It was always just a person standing somewhere."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 15 — Notes: To the Man at the Screen
 

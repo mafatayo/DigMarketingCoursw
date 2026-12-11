@@ -50,6 +50,14 @@ I'll try to deserve that.
 
 A stray leans against a watchman's shin. Nobody asked him to be there.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The dogs at the gates are still waiting. If you can't help here, help where you are: foster an animal for a week, or give to a rescue near you. It's a small act, and it's the same one.
+
+**Pass it on:** "Somebody told the dog it was only for two days."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 13 — Notes: Left Behind
 

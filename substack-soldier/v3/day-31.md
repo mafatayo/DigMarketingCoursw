@@ -52,6 +52,14 @@ Later Bohdan flew a patrol of his own. I stood behind him and watched the little
 
 Everyone goes still. The kettle is put on again very softly.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I can't tell you much about what overhead means without saying too much. What I can say is that not everything up there is looking for a soldier. If you've got a minute, read how humanitarian groups warn people about drones near homes, and pass it on to someone who'd never think to look.
+
+**Pass it on:** "The thing to fear isn't the machine. It's the person at the other end."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 31 — Notes: Not Looking for Us
 

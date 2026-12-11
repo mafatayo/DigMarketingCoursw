@@ -50,6 +50,14 @@ Halyna has asked me to add one more. *Wash your hands.* She says she has receive
 
 A nurse adds one more answer: wash your hands.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+You sent me questions, and I answered as honestly as I could. If you've got a question for somebody who's lived something hard, ask it gently and be ready for a short answer. Don't push.
+
+**Pass it on:** "You keep going by doing the next thing."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 89 — Notes: Two More
 

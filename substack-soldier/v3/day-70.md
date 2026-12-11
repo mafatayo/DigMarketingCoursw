@@ -60,6 +60,14 @@ He laughed, thinly. "That's not Plutarch."
 
 A nineteen-year-old promises to be bitter with his boots on.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Yaroslav is angry at leaders who've never carried water. If you vote, find out what yours have actually done for people they've never met, and tell one other person. That's what we mean by accountability.
+
+**Pass it on:** "Be bitter if you have to. But be bitter with your boots on."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 70 — Notes: Accountability
 

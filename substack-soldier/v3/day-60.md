@@ -48,9 +48,13 @@ I turned out the lamp. I could hear the ground, a long way off, doing whatever i
 
 A man empties his pockets because his head won't take stock.
 
-## How You Can Help (This Is Not a Fundraiser)
+## What You Can Do (This Is Not a Fundraiser)
 
-*Dispatches from the Line* is fiction and raises no money. If you want to help real people affected by the war, look at established humanitarian organizations such as the International Committee of the Red Cross or the UN Refugee Agency, and check any charity's record before you give.
+At sixty days I emptied my pockets and found everything I own. If you want to be useful this week, pick one thing you own that you don't need and give it to someone who does. Then tell them the story of it. It'll go further.
+
+**Pass it on:** "Keep looking. Ask the ordinary question. And remember both sides have mothers."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 60 — Notes: What I'd Ask

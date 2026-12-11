@@ -54,6 +54,14 @@ Yaroslav washed his hands at the bucket for twenty minutes. I counted. Then Moto
 
 A wounded officer gives orders in a steady voice while a boy ties the strap.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Our lieutenant was wounded and a nineteen-year-old tied the strap. If you've got a kid who's learning something hard, be in the room. Don't help. Just be there when they get it right.
+
+**Pass it on:** "He gave orders in a steady voice with his arm in pieces."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 78 — Notes: What a Lieutenant Costs
 

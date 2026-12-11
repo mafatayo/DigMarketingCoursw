@@ -46,6 +46,14 @@ But I'd said his name on camera, and I don't think I'd have said it otherwise. I
 
 A soldier says the dead man's name on camera.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Reporters came, and I said his name on camera. If you read the news, read one story this week all the way through, to the end, and look for the ordinary detail. Then tell somebody what you noticed.
+
+**Pass it on:** "A name misspelled is a second death. Check it."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 52 — Notes: To the Journalists
 

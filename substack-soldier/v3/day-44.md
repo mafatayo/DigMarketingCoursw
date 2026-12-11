@@ -46,6 +46,14 @@ I found out afterward that during those eleven hours the others had gone to the 
 
 A nurse enforces sleep as if it were a military operation.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I drank salt in my tea. Sleep is equipment. If you've got someone near you who's running on nothing, a new parent, a night-shift nurse, take over one thing so they can sleep. Don't make it a big gesture.
+
+**Pass it on:** "Nobody on the line or off it slept."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 44 — Notes: Nobody Slept
 

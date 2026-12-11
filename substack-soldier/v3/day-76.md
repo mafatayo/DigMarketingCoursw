@@ -58,6 +58,14 @@ She'd gone very quiet. When I asked, she said that every spring she thinks of th
 
 A stake and a strip of red cloth. A nurse says it is the part nobody puts in the news.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Zenko and I found a body at the edge of a field and marked it with red cloth. I won't say more. If you want to help the people whose job that is, look for groups that search for the missing and give names back. Ask what they need first.
+
+**Pass it on:** "Slow people with notebooks, walking fields. That's what peace will look like."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 76 — Notes: What the Thaw Gives Back
 

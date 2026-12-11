@@ -40,6 +40,14 @@ I don't know what happened to him. I'm just saying he was meant to be in it.
 
 A hundred voices from a dozen dugouts, and one that isn't there.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A hundred voices on the net and one I couldn't hear. If you sing in a choir, a church, a bar, a shower, dedicate one song this week to somebody missing. You don't have to say it. Just know.
+
+**Pass it on:** "Never ask permission to start a song."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 63 — Notes: The Ones We Can't Reach
 

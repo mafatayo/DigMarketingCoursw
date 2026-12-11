@@ -62,6 +62,14 @@ And the next morning he got orders, which he read with his face going carefully 
 
 He asks questions, takes notes, and carries the buckets the right way next time.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The lieutenant carried water the wrong way and learned the right way, and nobody mocked him. Next time someone junior admits they don't know something, thank them. It's the bravest thing anyone does at work.
+
+**Pass it on:** "I know that I don't know. Teach me."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 38 — Notes: Nineteen
 

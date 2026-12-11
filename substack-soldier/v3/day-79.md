@@ -78,6 +78,14 @@ I looked at Motor. Motor looked at me. Neither of us said it. I'd made him bette
 
 A boy hears it first, and his teacher knows what that costs.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I taught a boy to hear what's coming and I'm afraid of what that costs him. If you teach someone anything, ask yourself what it's for. Then tell them honestly.
+
+**Pass it on:** "Listen under the first sound. There's always something under it."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 79 — Notes: Teaching Children to Listen
 

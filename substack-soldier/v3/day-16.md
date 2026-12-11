@@ -52,6 +52,14 @@ I looked at Vira. She was sitting very still with her hand flat on the set.
 
 The net that laughs in the evening reads out a list at two in the morning.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Vira never says she can't find out. If somebody near you is waiting for news from a place that's gone quiet, sit with them. You can help find the right contact, the Red Cross runs a tracing service, and a call alone is worth a lot.
+
+**Pass it on:** "Someone's mother is looking at her phone every ten minutes."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 16 — Notes: The Net at Night
 

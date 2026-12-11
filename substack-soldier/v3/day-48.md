@@ -48,6 +48,14 @@ On the shelf the notebook with the green cover lay where he'd left it. Fifty-thr
 
 Nobody offered comfort. The section sat together, then held hands round a crate.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I won't tell you more about Bohdan than I did. If this one reached you, don't send me sympathy. Send someone you love a message today. Tell them you're glad they're here. That's what I wish I'd said to him.
+
+**Pass it on:** "He was twenty-three. Ask about his life. Not about his death."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 48 — Notes: Twenty-Three
 

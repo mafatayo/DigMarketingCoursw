@@ -44,6 +44,14 @@ When we got in, Bohdan asked what the song was. "A song about buses," said Motor
 
 Four bars is what a husband far from home can afford out loud.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Motor gets four bars out loud, and then he stops. I think about the people around you who can only say four bars. Ask them the next question. Then stay.
+
+**Pass it on:** "Four bars is what a man can afford out loud."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 9 — Notes: The Buses
 

@@ -56,6 +56,14 @@ Then he hummed his four bars until he fell asleep.
 
 Socks from one, a razor from another, a scarf from a third. The letters can't be replaced.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Motor walked into the dark for a bag of letters. What's the one thing you'd walk back for? Write it down and tell someone. Then scan the photographs and keep a copy somewhere. Do it this weekend.
+
+**Pass it on:** "Everything can be replaced except the things with a voice in them."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 46 — Notes: What You Take
 

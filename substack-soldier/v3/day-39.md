@@ -52,6 +52,14 @@ We sat a while longer. Then he said, "Some of the ones I taught are out here. I 
 
 He explains things to the frightened, and watches the lists for a name.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Zenko says a history teacher is useful to the frightened because we can say it has happened before and people survived. Be that for somebody. Tell them one true story about getting through something. Don't make it neat.
+
+**Pass it on:** "This has happened before, and people survived."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 39 — Notes: Empty Classrooms
 

@@ -54,6 +54,14 @@ Later I heard the small motor start up again behind the blanket, not the whine o
 
 A notebook of losses, each with a sorry, kept for the donors.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Bohdan wrote every loss down and said sorry to each. Keep a list of your own, of people who helped you. Then send one of them a note this week. Gratitude sent late is better than gratitude kept.
+
+**Pass it on:** "Every machine is somebody's wages. Say thank you to a stranger who gave."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 32 — Notes: Wages
 

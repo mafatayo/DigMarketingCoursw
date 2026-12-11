@@ -52,6 +52,14 @@ In the morning after the corridor I walked past her door and the light was on an
 
 A wife says the counting frightens her. A baker feeds a stranger six rolls.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The counting frightened my wife. If somebody you know jumps at loud sounds, don't joke about it. Ask once if they're okay. Then ask again next week. It means more than you'd think.
+
+**Pass it on:** "'Quiet' means nothing landed near. It doesn't mean nothing happened."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 67 — Notes: It Was Quiet
 

@@ -55,9 +55,13 @@ I laughed, a real one, a big one. It rolled out across the frost. We went down f
 
 A spoonful of extra sugar in the tea is how a section marks thirty days.
 
-## How You Can Help (This Is Not a Fundraiser)
+## What You Can Do (This Is Not a Fundraiser)
 
-*Dispatches from the Line* is fiction and raises no money. If you want to help real people affected by the war, look at established humanitarian organizations such as the International Committee of the Red Cross or the UN Refugee Agency, and check any charity's record before you give.
+One month in, I can tell you what I want. Not pity. Attention. Pick one organization you trust, read its last annual report, and decide if you'll support it. Then tell one friend you did. That's how it spreads.
+
+**Pass it on:** "We want attention. Pity expires in a week."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 30 — Notes: What We Want

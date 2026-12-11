@@ -56,6 +56,14 @@ I stood there a long while with the dead phone against my ear. Four hundred kilo
 
 A siren cuts the call. Both of them know what happens next.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I lied to my wife and then told her a smaller truth, and a siren cut us off. If someone you love is far away, call them and tell them the true size of your day, not more and not less. It's a kindness.
+
+**Pass it on:** "I'm all right. Not fine. All right."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 51 — Notes: Four Hundred Kilometers
 

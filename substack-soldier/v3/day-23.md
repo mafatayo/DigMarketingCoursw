@@ -56,6 +56,14 @@ I lay awake and listened to it run. Chug, chug, chug. A very small, very stubbor
 
 Two hours, a toothbrush and a lot of quiet profanity. The lamp comes on and the dugout cheers.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A generator is a limb. If you can, support the groups that fund power for clinics and hospitals. Ask them how much goes to fuel, they'll tell you, and the good ones are happy to.
+
+**Pass it on:** "Two hours, a toothbrush and a washer cut from my watch strap."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 23 — Notes: Maternity
 

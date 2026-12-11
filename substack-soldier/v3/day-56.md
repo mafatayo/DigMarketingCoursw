@@ -44,6 +44,14 @@ And he did, softly, the four bars drifting out across the frozen field. The sun 
 
 The first tea is poured twice. One mug is left on a sandbag.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I pour two mugs at 5:40 and drink one. If you've got a morning ritual, share it with someone who needs one. A person who's lost something often needs a routine more than advice.
+
+**Pass it on:** "The first sip, and nothing else until it's done."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 56 — Notes: Opening
 

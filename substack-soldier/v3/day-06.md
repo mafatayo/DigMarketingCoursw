@@ -38,6 +38,14 @@ I wore the socks to bed. They were far too hot. I wore them anyway.
 
 Everyone goes quiet when the names are read. Nobody reads anyone else's letter.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Mail still matters here. So send one, not to us, to anyone you've been meaning to write to. A letter has a different weight than a text. If you want to give money, give to a registered humanitarian charity whose accounts you've read, and keep the receipt.
+
+**Pass it on:** "Letters are for the things that can wait. That's why they hold the things that can't."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 6 — Notes: Mail Is for What Can Wait
 

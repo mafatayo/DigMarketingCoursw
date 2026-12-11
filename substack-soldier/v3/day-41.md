@@ -50,6 +50,14 @@ In the morning Daniel looked ten years older. He drank his tea with both hands. 
 
 A nurse from Canada learns the word for grandmother, and leaves looking ten years older.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A nurse from Canada came with bandages and said it was a small thing. It wasn't. If you can't come, learn what's actually requested: a lot of aid groups publish a current needs list. Send what's on it and nothing that isn't.
+
+**Pass it on:** "Small help, repeated ten thousand times, is exactly the right size."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 41 — Notes: What the World Can Do
 

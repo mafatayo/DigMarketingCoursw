@@ -46,6 +46,14 @@ On the night of the rumor, Vira said something that stuck. "I've decided to be i
 
 A medic does the sum of who she can save with what she has.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Halyna ran out of the one bandage she needed. If you donate to anyone, ask for a receipt and read it. And if a group can't tell you where a pound went, give to one that can.
+
+**Pass it on:** "Where did the money go? Ask. It isn't rude."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 72 — Notes: Receipts, Again
 

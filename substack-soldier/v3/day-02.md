@@ -50,6 +50,14 @@ There was a chip in the handle. I put my thumb in it.
 
 A chipped mug with a cartoon cat is passed across a crate before anyone says welcome.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Somebody told me to stop listening so hard and sleep. I'd tell you the opposite: listen harder to what's already around you. Take a first-aid course this month, a real one, with a mannequin and an instructor. It's the best thing I've seen anyone learn here.
+
+**Pass it on:** "Ours leave. Theirs arrive. If you hear it arrive, it's already someone else's."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 2 — Notes: Evacuated
 

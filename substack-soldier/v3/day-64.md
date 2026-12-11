@@ -42,6 +42,14 @@ At ten minutes there was a message. One word. *Fine.*
 
 A child's face, a rabbit on a screen, and a single word back: Fine.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The call got cut by a siren and I got one word back. If you've got a family member who's somewhere unsafe, agree on a single word that means I'm okay. Use it. It's the kindest thing you can do for each other.
+
+**Pass it on:** "Fine. One word, and then I could breathe."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 64 — Notes: Mid-Call
 

@@ -48,6 +48,14 @@ I thought, not for the first time, about the other side. About men in holes like
 
 A nurse counts toes before she sleeps. Soup and wet wool make the dugout a home.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+They freeze cities on purpose and call it strategy. If you're somewhere warm, check on one older neighbor this week and ask if their heating works. Then, if you give anywhere, give to a group that gets blankets and fuel to people. Ask what they spend per household.
+
+**Pass it on:** "To freeze a city is a decision."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 33 — Notes: Cold as a Weapon
 

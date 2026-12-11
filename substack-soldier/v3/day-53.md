@@ -54,6 +54,14 @@ That night, though, the shelling was worse than it had been in a week. As if the
 
 Everyone wants to believe it. A day of hope costs a night of shelling.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I wanted that ceasefire more than anyone, and the shelling got worse. Before you share a hopeful rumor this week, find the source. It matters more than being first. The people living it will thank you.
+
+**Pass it on:** "Wait a day. Most rumors die by lunch."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 53 — Notes: Ending It
 

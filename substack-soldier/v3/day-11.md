@@ -40,6 +40,14 @@ When I came into the dugout Vira sniffed the air and said, "Lemon. Fine. Lys can
 
 Ten clean minutes and a stranger's cigarette: the point of rest in one gesture.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Ten minutes of hot water was somebody's whole morning. If your town has a shelter for people who've fled something, find out if they need towels and soap. They almost always do, and nobody ever thinks of it.
+
+**Pass it on:** "One shower is a driver, a boiler and a risk. Ten minutes under it is the point of everything."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 11 — Notes: Water Upstairs
 

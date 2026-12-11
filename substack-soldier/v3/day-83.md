@@ -66,6 +66,14 @@ For a long time nobody wanted to be the first to speak.
 
 A melon, a cow, a cake, a bus stop. And a chair left for someone.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+We each described our perfect Tuesday and left a chair for someone. Do it with your family tonight, over dinner, no phones. Ask each person to describe the best plain day they can think of.
+
+**Pass it on:** "Justice looks like a Tuesday."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 83 — Notes: Tuesdays
 

@@ -44,6 +44,14 @@ I wrote my own list, the first line trembling a little. *Sound. Quiet. A room th
 
 A welder with a prosthetic leg asks what we will do on a Monday.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A man with a prosthetic leg asked what we'll do on a Monday. Ask the people around you the same thing, and write the answers down. Everyone has a Monday they're afraid of.
+
+**Pass it on:** "Write the plan for Monday now."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 81 — Notes: Monday
 

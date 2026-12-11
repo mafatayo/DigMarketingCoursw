@@ -46,6 +46,14 @@ On the walk back none of us said much. Bohdan, ahead of me, was carrying a jar o
 
 Walnuts, a bottle and a dog under the table: a kitchen with a plastic sheet for a window.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+There were twenty-six families on that road and eleven left. Look up how many of your neighbors came from a war. Then take one of them a meal, or help with a form. It's rarely about money.
+
+**Pass it on:** "Eleven of twenty-six. Somebody should count."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 20 — Notes: Eleven
 

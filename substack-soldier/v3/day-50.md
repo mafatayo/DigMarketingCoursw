@@ -52,6 +52,14 @@ I went and sat with the Colonel in the corner, and he leaned into me, and I look
 
 A radio operator reads the notebook aloud so the donors hear every sorry.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Vira read the notebook aloud so the donors would hear every sorry. If you give to anyone, ask them to tell you plainly what went wrong, too. The good ones will. The ones who only send good news are worth a second look.
+
+**Pass it on:** "Behind every lost machine is a boy."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 50 — Notes: The Notebook
 

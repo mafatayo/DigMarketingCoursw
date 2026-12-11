@@ -44,6 +44,14 @@ Later, going out, I saw her kneel by the door with her bag, checking it. The tou
 
 She packs her bag every night as if for a trip she knows she will take.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Halyna packs her bag like she's leaving for a trip she knows she'll take. Learn to stop a bleed. It takes an afternoon. Then teach the next person, because that's how it works here, and it's how it should work everywhere.
+
+**Pass it on:** "You won't use it. I hope you won't. But one day you'll be the only one with two hands."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 34 — Notes: Basement Ward
 

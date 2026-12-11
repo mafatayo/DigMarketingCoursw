@@ -48,6 +48,14 @@ He said it flat. Like a man reporting the weather. I've been thinking about it s
 
 A stranger refuses to give her name, and the sergeant takes his cap off.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+She wouldn't give me her name, and I wouldn't give you a link. What I'll say is what she told me: she doesn't want thanks, she wants it to stop. If you want to help, support groups that deliver food and medicine, and check how they spend it before you give.
+
+**Pass it on:** "I don't want your thanks. I want it to stop."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 12 — Notes: What She Said
 

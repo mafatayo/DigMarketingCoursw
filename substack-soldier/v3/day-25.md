@@ -42,6 +42,14 @@ That was all he said. I didn't ask what happened to the friend. You don't.
 
 One man's lullaby on three strings, and a whole dugout humming.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+One man with three strings made a whole dugout sing. If you play something, play it for someone who needs it, a care home, a shelter, a ward. Don't ask what song they want. Start with something old.
+
+**Pass it on:** "Three strings turned out to be exactly enough."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 25 — Notes: Under the Ground
 

@@ -52,6 +52,14 @@ And the corridor. The mattress folded against the wall. A flashlight on a hook a
 
 A creak on a stair undoes a man in a stairwell.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+My daughter has a packed go-bag by the door. If you live somewhere safe, put one together anyway, with water, a charger, copies of your documents. It's a small act of respect for how people live elsewhere.
+
+**Pass it on:** "A card with her name and a phone number written in marker, in case."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 66 — Notes: Go-Bags
 

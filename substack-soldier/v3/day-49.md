@@ -50,6 +50,14 @@ When he left he put a hand on each of our shoulders, one by one, and said someth
 
 Everyone says the name aloud, and it stops being a stone in the chest.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+We said his name aloud and the stone in my chest turned into a word in a room. If you've lost someone and never said their name out loud, do it tonight, to a person or a candle. Then let somebody say it back.
+
+**Pass it on:** "Say the name. Out loud. In a room."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 49 — Notes: Burying Together
 

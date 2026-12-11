@@ -48,6 +48,14 @@ I couldn't hear in my left ear until the next morning. Zenko wore the glasses cr
 
 Cracked glasses and a joke about a more balanced view are how a section absorbs a near miss.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Get down first, think after. It's good advice for more than shells. If you're someone who can drive, or lift, or knows how to fix a roof, find out which local group is helping people who've fled a war. They need hands more than they need your opinion.
+
+**Pass it on:** "The mud doesn't care about heroes. It cares about who helps pull the boot out."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 8 — Notes: A Field You Can't Plow
 

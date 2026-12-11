@@ -42,9 +42,13 @@ It was only at the second stop that I remembered the tea. I'd left about half of
 
 Nobody says the big sentence. The last words in a doorway are about food and a collar.
 
-## How You Can Help (This Is Not a Fundraiser)
+## What You Can Do (This Is Not a Fundraiser)
 
-*Dispatches from the Line* is fiction and raises no money. If you want to help real people affected by the war, look at established humanitarian organizations such as the International Committee of the Red Cross or the UN Refugee Agency, and check any charity's record before you give.
+I left that tea on the table and I still wonder who drank it. If you read this and thought of someone in a corridor tonight, here's what I'd do: give a little to the Red Cross or UNHCR, or to any aid group whose accounts you can actually read. Don't give to a stranger's link. I don't have one.
+
+**Pass it on:** "A six-year-old has a favorite wall in the hallway. Picture that when you read 'the situation.'"
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 1 — Notes: The Corridor

@@ -60,6 +60,14 @@ I lay on the bunk later grinning at the ceiling, and thinking: that's the thing.
 
 Three hours of shouting about a disallowed goal, and then the sergeant concedes.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+We argued about a goal for three hours and it was the best night in weeks. Call somebody you disagree with about something unimportant and argue happily. That's all the work I can ask of you today.
+
+**Pass it on:** "Fighting about nothing felt like peacetime."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 26 — Notes: Watching the Match
 

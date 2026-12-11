@@ -44,6 +44,14 @@ Rest, I decided, is whatever you can steal from the day.
 
 Hope is a loose tooth. The section keeps touching it and then goes back to work.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Hope is a loose tooth. If somebody you love is waiting for something right now, a diagnosis, a call, a rotation, don't tell them it'll be fine. Tell them you'll wait with them. That's the part that holds.
+
+**Pass it on:** "Waiting is work. Do it with someone."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 19 — Notes: No Rotation
 

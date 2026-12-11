@@ -50,6 +50,14 @@ And I went.
 
 A smell of turned earth and a bird trying a phrase. Hope is let in for a song.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The thaw smells like a garden and a warning. If you grow anything, grow a bit extra and give it to somebody who doesn't have a garden. Plant something this week, even a pot on a windowsill.
+
+**Pass it on:** "The answer to the war is somebody planting."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 75 — Notes: Signs of Spring
 

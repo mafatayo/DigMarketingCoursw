@@ -48,6 +48,14 @@ It was the nearest thing to a laugh any of us had. We gave it a minute.
 
 A birth and a death in the same hour, on the same piece of paper.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A birth and a death in the same hour, on the same piece of paper. If you've got news, good or bad, don't sit on it. Tell someone you love, and ask if they'll tell someone else.
+
+**Pass it on:** "Two lists, soldiers and civilians. The second one isn't shorter."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 86 — Notes: Two Lists
 

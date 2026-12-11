@@ -42,6 +42,14 @@ I also left one jar unopened, on the shelf, next to Pasha's razor. Nobody asked 
 
 A prayer at six every evening, from someone the section will never meet.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A stranger prayed for me at six every evening and I never met her. You can do something like that without any god: pick a time each day and think of one person you don't know who's having a hard time. It sounds small. It isn't.
+
+**Pass it on:** "Someone you'll never meet is thinking of you at six o'clock."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 21 — Notes: What She Prayed
 

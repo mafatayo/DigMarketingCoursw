@@ -46,6 +46,14 @@ Three each. It wasn't a good breakfast; it was a breakfast. Vira, with her mouth
 
 Shaving on Sundays and an argument about lunch are how the section stays itself afterward.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A man was carried past my door on a blanket and I never learned his name. If you want to do something, learn who in your town runs a blood drive and book a slot. It's the one gift you can give that goes straight to a stranger's arm.
+
+**Pass it on:** "Somebody walks beside the stretcher and keeps talking. Be that person."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 7 — Notes: Basement Sunday
 

@@ -50,6 +50,14 @@ Motor hummed his four bars until about three, and then stopped, and I heard him 
 
 The razor stays on the shelf at the same angle, a small decision about not being finished yet.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+If you ever have to deliver news like Halyna did, slow down and say the name first. That's the whole lesson. And if you want to support the people who do that work every day, look for the ones with accountable accounts, a hospital, a Red Cross unit, a counseling line.
+
+**Pass it on:** "When you give bad news, say the name first. Then wait."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 14 — Notes: His Sister
 

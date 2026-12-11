@@ -52,6 +52,14 @@ I looked at him then. He was holding the envelope like a bird, with both hands, 
 
 A daughter writes with a pen so her father can have one clean moment of joy.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Zenko's daughter wrote a letter because the phone is for bad news now. So: next time you've got something good to say, say it on paper. Put it in the post. Somebody will keep it forever.
+
+**Pass it on:** "The phone is for bad news now. Send something good in an envelope."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 28 — Notes: The Phone Is for Bad News
 

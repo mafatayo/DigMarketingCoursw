@@ -54,6 +54,14 @@ We didn't, of course. But I wrote one note and taped it to the lid of the next b
 
 A case of the right batteries, and a boy who knows whose they were.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Somebody drew a smiling sun on the lid of a crate. If you pack a box for anyone, a food bank, a shelter, a refugee family, draw a sun on it. And ask the receiving group what they need first. Don't guess.
+
+**Pass it on:** "Someone folded these socks on a Tuesday evening. That's the part the war can't touch."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 57 — Notes: What's in the Box
 

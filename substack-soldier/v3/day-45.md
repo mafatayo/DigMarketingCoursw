@@ -40,6 +40,14 @@ Behind me in the dugout I heard Vira say, to nobody, in a voice with nothing in 
 
 Nobody wants the phones back. They want the people in them.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Three days without phones and then thirty-seven messages. If you know a family waiting for news, call them and say nothing important. Just be there on the line. You'd be amazed what that does.
+
+**Pass it on:** "Silence from the front is a mother's worst hour."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 45 — Notes: Silence
 

@@ -52,6 +52,14 @@ I didn't say it. I ate the cake.
 
 The cake was crushed biscuits and a power-cut candle. The section knew exactly who needed the most looking after.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Bohdan is the one they'd go for, and I knew it over cake. If you want to do something, don't do the loud thing. Share this with one person who can't stop scrolling past the war, and ask them to read the whole thing.
+
+**Pass it on:** "Someone had to be the one who flew. Everyone else knew who needed looking after."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 17 — Notes: Candles
 

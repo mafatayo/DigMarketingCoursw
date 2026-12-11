@@ -46,6 +46,14 @@ I should say that none of us said who'd begun it. We left the bridge in the cent
 
 A drawing in a notebook gets pinned to a wall, in the middle, at eye level.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Bohdan drew a bridge and we pinned it in the middle of the wall. If you build, design, wire, or fix, offer an evening to a local group that's collecting skills for rebuilding. Many are looking and don't know where to find you.
+
+**Pass it on:** "An arch is the oldest hope. Every arch says we shall cross this."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 82 — Notes: Who Builds the Bridge
 

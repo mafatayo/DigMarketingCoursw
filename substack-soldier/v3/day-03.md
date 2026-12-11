@@ -56,6 +56,14 @@ I never worked out whether he meant the section or something underneath it. Vira
 
 The section argues about salt. Small fights are how six strangers become a unit.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Nobody here planned to be a soldier. If you know someone who got pulled out of an ordinary life, a nurse, a teacher, a mechanic, ask them what they miss. Then listen to the whole answer. That's all any of us wanted from the people at home.
+
+**Pass it on:** "The soldier you imagine is rare. We are mostly people waiting to go back to what we were."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 3 — Notes: Before
 

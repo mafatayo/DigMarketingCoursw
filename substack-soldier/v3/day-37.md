@@ -50,6 +50,14 @@ Oleh left at dawn. I stood on the steps and watched his battered truck, loaded t
 
 A sergeant does sums three times and crosses out each number.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A loaf of bread is seven people. So the next time you're in a supermarket, thank the person stocking the shelves. And if you want to help a hungry town, give to a food charity with audited accounts, they can tell you exactly where a month's flour goes.
+
+**Pass it on:** "If I don't bring the bread, you don't eat. If you don't eat, you don't fight."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 37 — Notes: Bread
 

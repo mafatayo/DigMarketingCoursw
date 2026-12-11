@@ -50,6 +50,14 @@ I've started keeping a tally of what we agree on. It's long. It includes: tea, d
 
 A sock and a joke settle a long dispute about a kettle.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+We argued about a kettle and sometimes about orders and then did the job anyway. Tell somebody this week that you disagree with them and you'll still help. Then help.
+
+**Pass it on:** "I disagree with you completely. And I'd give you my last sock."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 71 — Notes: What We Argue About
 

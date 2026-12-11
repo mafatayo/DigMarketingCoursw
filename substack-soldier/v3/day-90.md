@@ -56,9 +56,13 @@ I just listen.
 
 A boy shaves with a dead man's razor, and a sergeant sings the whole song.
 
-## How You Can Help (This Is Not a Fundraiser)
+## What You Can Do (This Is Not a Fundraiser)
 
-*Dispatches from the Line* is fiction and raises no money. If you want to help real people affected by the war, look at established humanitarian organizations such as the International Committee of the Red Cross or the UN Refugee Agency, and check any charity's record before you give.
+Ninety days, and a sergeant sang the whole song. If this series got to you, here's what I'd ask. Pick one organization you trust, read its accounts, and give if you can. Then pass these posts on, with the word fiction attached, so nobody mistakes what they are. That's all.
+
+**Pass it on:** "End it, so the baker can sleep."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
 
 ---
 # Day 90 — Notes: End It

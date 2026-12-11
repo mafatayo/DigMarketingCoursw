@@ -58,6 +58,14 @@ Halyna had him. She'd had him for ten seconds already. She was saying his name a
 
 A teacher says: Gentleman, I appear to have been a poor student of cover.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I won't say what that night cost. If you were moved by it, here's the one thing I'd ask: go and find out what the civilians in the cellars went through that night. Read one account by someone who was there, and pass it on.
+
+**Pass it on:** "Civilians in the cellars were in that night too."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 85 — Notes: Shelter Count
 

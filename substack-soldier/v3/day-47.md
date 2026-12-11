@@ -40,6 +40,14 @@ When I put out the lamp that night I thought: *that was a very good day, and I s
 
 Eggs, a clear sky, mail, and a fox drawn small in a margin.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I wrote down a good day so I'd remember it. Do it tonight: write down one plain good thing from this week, in a notebook, on paper. When you've got a bad week, read it.
+
+**Pass it on:** "If you wonder what we're fighting for, it's days like that, in as many kitchens as possible."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 47 — Notes: A Good Day, Elsewhere
 

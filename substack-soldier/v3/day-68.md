@@ -50,6 +50,14 @@ I told him about the eggs.
 
 A child hands over a toy rabbit and says he has to come back too.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+My daughter said that wasn't a promise and she was right. If you've ever promised a child something you couldn't keep, call them or write to them tonight. Say you're sorry about it. Then tell them what you can promise.
+
+**Pass it on:** "He can go. But he has to come back, too."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 68 — Notes: Promises
 

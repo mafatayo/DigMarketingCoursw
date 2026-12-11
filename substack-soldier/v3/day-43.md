@@ -54,6 +54,14 @@ We charged everything. Every phone, every radio. Zenko charged a tiny mp3 player
 
 The last ten minutes of charge, spent on a kitchen four hundred kilometers away.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+My last ten minutes of charge went on my wife's voice. Charge somebody's phone this week, at the library, at the station, in your home. It's the closest thing I know to giving a person their family.
+
+**Pass it on:** "A power bank is a mother's call to her son."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 43 — Notes: The Phone Is a Lifeline
 

@@ -74,6 +74,14 @@ He paid. He tipped too much, I noticed, and said nothing. At the door he hugged 
 
 A friend reaches under a table and says: It's only a tray.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+A dropped tray put me on the floor of a café. If someone near you flinches, say it's okay and change nothing about the room. Then ask if they want to sit somewhere quieter.
+
+**Pass it on:** "Please be patient with the ones who flinch."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 69 — Notes: The Injury You Can't Bandage
 

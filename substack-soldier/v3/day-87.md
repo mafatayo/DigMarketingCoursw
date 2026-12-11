@@ -58,6 +58,14 @@ Motor read over my shoulder this morning, silently, like a very large owl. "Add 
 
 A wife says: I've been counting too.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I believe in small decency, kitchens, and a wife who counts too. Tell someone near you what you believe, in a sentence, out loud. Ask them theirs. Don't argue.
+
+**Pass it on:** "Stop letting 'tragedy' be the word. Say who did it."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 87 — Notes: What I Ask
 

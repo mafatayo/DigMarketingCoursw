@@ -58,6 +58,14 @@ I lay there and didn't say any of it.
 
 Two men admit at two in the morning that neither is fine.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Bohdan and I admitted at two in the morning that neither of us was fine, and it was the best conversation I had that month. Tell someone you trust the real size of it this week. You don't have to fix it. Just say it out loud.
+
+**Pass it on:** "Fear isn't the opposite of courage. It's the price."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 36 — Notes: The Siren
 

@@ -54,6 +54,14 @@ I notice something else, too. She's the only person in the dugout who hasn't cri
 
 She works frequencies for four hours and has not cried once.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Vira has not cried once. I think she's saving it, and I think she knows how much. Notice the one person at work or home who never complains. Ask them how they're doing. Then wait for the answer.
+
+**Pass it on:** "Arguing is for people with time. I have a radio."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 40 — Notes: Magpie
 

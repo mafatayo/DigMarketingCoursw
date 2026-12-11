@@ -56,6 +56,14 @@ There's a ninth rule I noticed myself, that isn't on the list. You can say Pasha
 
 A newcomer is timed on how long he sits in the wrong place. That is how a unit teaches.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Zenko writes the rules down so nobody has to learn them the hard way. You could do the same thing for someone: write down one thing you wish somebody had told you. Send it to a person who's starting something hard. It costs nothing and it travels.
+
+**Pass it on:** "There are rules nobody writes down. We write them down anyway."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 5 — Notes: What the Children Call It
 

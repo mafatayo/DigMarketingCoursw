@@ -62,6 +62,14 @@ I didn't know what to say.
 
 The hardest thing in the war is saying the sentence in a hospital room.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The hardest thing I've done was telling Dmytro in a ward. If you visit someone in hospital this week, bring something warm and stay longer than you think you should. Don't talk about the cure.
+
+**Pass it on:** "Bring oranges. Stay longer than you think you should."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 59 — Notes: The Ward
 

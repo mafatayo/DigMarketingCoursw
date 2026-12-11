@@ -54,6 +54,14 @@ I promised her I'd try.
 
 A gap on the poetry shelf for the readers who don't return.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The library keeps a gap on the shelf for the ones who don't return. If you've got a book you love, give it to someone and tell them why. Don't ask for it back.
+
+**Pass it on:** "There are shelves like that in every kitchen here."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 24 — Notes: The Gap
 

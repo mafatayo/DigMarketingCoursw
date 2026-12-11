@@ -34,6 +34,14 @@ What I haven't worked out is who the column "if they're bored" is for.
 
 The kettle rule, whoever empties it fills it, is the only one nobody breaks.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+The war decides who gets to cook, even for grandmothers. If you can afford one thing this week, cook a meal for somebody who can't, a neighbor, someone newly arrived from a war, and sit down with them while they eat it.
+
+**Pass it on:** "Smoke is a signal. Even a kettle is a decision."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 4 — Notes: Smoke
 

@@ -78,6 +78,14 @@ I said I thought so. I'm trying to believe it.
 
 A fox on a clean page is a small exchange between a soldier and a child.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+I drew him a fox because I couldn't draw him a different world. If you can, give some time to a group that does art with children who've been through war. They exist in a lot of cities and they're always short of paper.
+
+**Pass it on:** "By the sixth week, one boy drew a dog."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 22 — Notes: Drawings
 

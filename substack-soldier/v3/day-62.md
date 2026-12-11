@@ -40,6 +40,14 @@ There were five mugs too many on the crate by the end, because everyone had take
 
 Two empty chairs, a toast to the plates, and one chair too many.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Seven dishes and two empty chairs. If you're setting a table this year, leave one place for someone who can't be there and say who it's for, out loud. If you give anywhere, give to a group feeding people who're away from home.
+
+**Pass it on:** "To the plates. To whoever the plates are for."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 62 — Notes: Basements
 

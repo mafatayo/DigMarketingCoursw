@@ -74,6 +74,14 @@ When she left she gave each of us a hard look and a hard pinch on the cheek, eve
 
 She takes off her headscarf for the one who isn't there.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Lidiya wouldn't give her name and she took off her headscarf for a boy she'd met once. Find the person in your area who cooks for strangers and volunteer one evening. Don't make it an event. Just peel potatoes.
+
+**Pass it on:** "I don't know what else to do with a very large pot."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 58 — Notes: The Other Army
 

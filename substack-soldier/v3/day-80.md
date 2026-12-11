@@ -68,6 +68,14 @@ Motor, who'd been listening from the steps, grunted. "Next time I'll come."
 
 Three people on plastic chairs, a plate of biscuits, and a woman who says: Your body learned a job.
 
+## What You Can Do (This Is Not a Fundraiser)
+
+Halyna finally talked and a stranger with biscuits listened. If you can afford it, pay for one hour of counseling for someone who can't. If you can't, learn a few simple grounding tricks and pass them on. Breathe out longer than in.
+
+**Pass it on:** "Your body learned a job. It hasn't been told the job has changed."
+
+*Fiction. This series raises no money. If you give, give to an established organization whose accounts you've read.*
+
 ---
 # Day 80 — Notes: A Place to Say It
 
